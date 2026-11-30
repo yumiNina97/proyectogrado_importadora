@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_sipd_root" name="SIPD" sequence="60" groups="group_sipd_admin" web_icon="stock,static/description/icon.png"/>
+    <menuitem id="menu_sipd_panel" name="Panel de control" parent="menu_sipd_root" action="action_sipd_panel" sequence="1"/>
+    <menuitem id="menu_sipd_prediccion" name="Predicción por producto" parent="menu_sipd_root" action="action_sipd_prediccion" sequence="2"/>
+    <menuitem id="menu_sipd_alerta" name="Alertas y recomendaciones" parent="menu_sipd_root" action="action_sipd_alerta" sequence="3"/>
+    <menuitem id="menu_sipd_datos" name="Datos" parent="menu_sipd_root" sequence="10"/>
+    <menuitem id="menu_sipd_dataset" name="Dataset semanal" parent="menu_sipd_datos" action="action_sipd_dataset" sequence="1"/>
+    <menuitem id="menu_sipd_modelo" name="Historial de modelos" parent="menu_sipd_datos" action="action_sipd_modelo" sequence="2"/>
+    <menuitem id="menu_sipd_ejecucion" name="Ejecuciones de flujos" parent="menu_sipd_datos" action="action_sipd_ejecucion" sequence="3"/>
+</odoo>

@@ -1,0 +1,2461 @@
+sku,semana_inicio,unidades_vendidas,stock_cierre,precio_prom,categoria,origen
+BAN-01,2026-08-10,34.0,,50.97,Baño,Mayorista/Minorista
+BAN-01,2026-08-17,27.0,,51.85,Baño,Mayorista/Minorista
+BAN-01,2026-08-24,27.0,,48.96,Baño,Mayorista/Minorista
+BAN-01,2026-08-31,11.0,,58.18,Baño,Minorista
+BAN-01,2026-09-07,0,,,Baño,Sin venta
+BAN-01,2026-09-14,0,,,Baño,Sin venta
+BAN-01,2026-09-21,0,,,Baño,Sin venta
+BAN-01,2026-09-28,0,,,Baño,Sin venta
+BAN-01,2026-10-05,0,,,Baño,Sin venta
+BAN-01,2026-10-12,0,,,Baño,Sin venta
+BAN-01,2026-10-19,0,,,Baño,Sin venta
+BAN-01,2026-10-26,0,,,Baño,Sin venta
+BAN-01,2026-11-02,0,,,Baño,Sin venta
+BAN-01,2026-11-09,0,,,Baño,Sin venta
+BAN-01,2026-11-16,0,,,Baño,Sin venta
+BAN-02,2026-08-10,3.0,,69.0,Baño,Mayorista
+BAN-02,2026-08-17,4.0,,85.0,Baño,Minorista
+BAN-02,2026-08-24,3.0,,68.33,Baño,Minorista
+BAN-02,2026-08-31,13.0,,77.62,Baño,Mayorista/Minorista
+BAN-02,2026-09-07,0,,,Baño,Sin venta
+BAN-02,2026-09-14,1.0,,85.0,Baño,Minorista
+BAN-02,2026-09-21,0,,,Baño,Sin venta
+BAN-02,2026-09-28,8.0,,72.25,Baño,Mayorista/Minorista
+BAN-02,2026-10-05,0,,,Baño,Sin venta
+BAN-02,2026-10-12,0,,,Baño,Sin venta
+BAN-02,2026-10-19,0,,,Baño,Sin venta
+BAN-02,2026-10-26,0,,,Baño,Sin venta
+BAN-02,2026-11-02,4.0,,72.5,Baño,Mayorista
+BAN-02,2026-11-09,2.0,,85.0,Baño,Minorista
+BAN-02,2026-11-16,1.0,,80.0,Baño,Minorista
+BAN-03,2026-08-10,0,,,Baño,Sin venta
+BAN-03,2026-08-17,0,,,Baño,Sin venta
+BAN-03,2026-08-24,1.0,,70.0,Baño,Minorista
+BAN-03,2026-08-31,1.0,,70.0,Baño,Minorista
+BAN-03,2026-09-07,38.0,,45.79,Baño,Mayorista/Minorista
+BAN-03,2026-09-14,0,,,Baño,Sin venta
+BAN-03,2026-09-21,0,,,Baño,Sin venta
+BAN-03,2026-09-28,3.0,,113.33,Baño,Minorista
+BAN-03,2026-10-05,5.0,,70.0,Baño,Minorista
+BAN-03,2026-10-12,2.0,,77.5,Baño,Minorista
+BAN-03,2026-10-19,2.0,,97.5,Baño,Minorista
+BAN-03,2026-10-26,0,,,Baño,Sin venta
+BAN-03,2026-11-02,3.0,,58.0,Baño,Mayorista
+BAN-03,2026-11-09,0,,,Baño,Sin venta
+BAN-03,2026-11-16,0,,,Baño,Sin venta
+BAN-04,2026-08-10,0,,,Baño,Sin venta
+BAN-04,2026-08-17,0,,,Baño,Sin venta
+BAN-04,2026-08-24,0,,,Baño,Sin venta
+BAN-04,2026-08-31,0,,,Baño,Sin venta
+BAN-04,2026-09-07,0,,,Baño,Sin venta
+BAN-04,2026-09-14,0,,,Baño,Sin venta
+BAN-04,2026-09-21,0,,,Baño,Sin venta
+BAN-04,2026-09-28,0,,,Baño,Sin venta
+BAN-04,2026-10-05,0,,,Baño,Sin venta
+BAN-04,2026-10-12,4.0,,26.25,Baño,Minorista
+BAN-04,2026-10-19,0,,,Baño,Sin venta
+BAN-04,2026-10-26,0,,,Baño,Sin venta
+BAN-04,2026-11-02,0,,,Baño,Sin venta
+BAN-04,2026-11-09,0,,,Baño,Sin venta
+BAN-04,2026-11-16,0,,,Baño,Sin venta
+BAN-05,2026-08-10,0,,,Baño,Sin venta
+BAN-05,2026-08-17,0,,,Baño,Sin venta
+BAN-05,2026-08-24,0,,,Baño,Sin venta
+BAN-05,2026-08-31,2.0,,70.0,Baño,Minorista
+BAN-05,2026-09-07,0,,,Baño,Sin venta
+BAN-05,2026-09-14,0,,,Baño,Sin venta
+BAN-05,2026-09-21,1.0,,70.0,Baño,Minorista
+BAN-05,2026-09-28,0,,,Baño,Sin venta
+BAN-05,2026-10-05,0,,,Baño,Sin venta
+BAN-05,2026-10-12,1.0,,80.0,Baño,Minorista
+BAN-05,2026-10-19,0,,,Baño,Sin venta
+BAN-05,2026-10-26,0,,,Baño,Sin venta
+BAN-05,2026-11-02,0,,,Baño,Sin venta
+BAN-05,2026-11-09,1.0,,85.0,Baño,Minorista
+BAN-05,2026-11-16,0,,,Baño,Sin venta
+BAN-06,2026-08-10,14.0,,97.5,Baño,Mayorista/Minorista
+BAN-06,2026-08-17,0,,,Baño,Sin venta
+BAN-06,2026-08-24,0,,,Baño,Sin venta
+BAN-06,2026-08-31,0,,,Baño,Sin venta
+BAN-06,2026-09-07,0,,,Baño,Sin venta
+BAN-06,2026-09-14,0,,,Baño,Sin venta
+BAN-06,2026-09-21,5.0,,130.0,Baño,Minorista
+BAN-06,2026-09-28,20.0,,112.75,Baño,Mayorista/Minorista
+BAN-06,2026-10-05,4.0,,127.5,Baño,Minorista
+BAN-06,2026-10-12,13.0,,112.31,Baño,Mayorista/Minorista
+BAN-06,2026-10-19,2.0,,130.0,Baño,Minorista
+BAN-06,2026-10-26,7.0,,100.0,Baño,Minorista
+BAN-06,2026-11-02,22.0,,108.41,Baño,Mayorista/Minorista
+BAN-06,2026-11-09,2.0,,120.0,Baño,Minorista
+BAN-06,2026-11-16,2.0,,115.0,Baño,Minorista
+BAN-07,2026-08-10,1.0,,100.0,Baño,Minorista
+BAN-07,2026-08-17,1.0,,100.0,Baño,Minorista
+BAN-07,2026-08-24,0,,,Baño,Sin venta
+BAN-07,2026-08-31,0,,,Baño,Sin venta
+BAN-07,2026-09-07,0,,,Baño,Sin venta
+BAN-07,2026-09-14,0,,,Baño,Sin venta
+BAN-07,2026-09-21,0,,,Baño,Sin venta
+BAN-07,2026-09-28,0,,,Baño,Sin venta
+BAN-07,2026-10-05,0,,,Baño,Sin venta
+BAN-07,2026-10-12,0,,,Baño,Sin venta
+BAN-07,2026-10-19,0,,,Baño,Sin venta
+BAN-07,2026-10-26,1.0,,100.0,Baño,Minorista
+BAN-07,2026-11-02,0,,,Baño,Sin venta
+BAN-07,2026-11-09,0,,,Baño,Sin venta
+BAN-07,2026-11-16,0,,,Baño,Sin venta
+BAN-08,2026-08-10,0,,,Baño,Sin venta
+BAN-08,2026-08-17,0,,,Baño,Sin venta
+BAN-08,2026-08-24,0,,,Baño,Sin venta
+BAN-08,2026-08-31,0,,,Baño,Sin venta
+BAN-08,2026-09-07,0,,,Baño,Sin venta
+BAN-08,2026-09-14,0,,,Baño,Sin venta
+BAN-08,2026-09-21,0,,,Baño,Sin venta
+BAN-08,2026-09-28,2.0,,85.0,Baño,Minorista
+BAN-08,2026-10-05,6.0,,75.0,Baño,Minorista
+BAN-08,2026-10-12,4.0,,80.0,Baño,Minorista
+BAN-08,2026-10-19,3.0,,86.67,Baño,Minorista
+BAN-08,2026-10-26,2.0,,77.5,Baño,Minorista
+BAN-08,2026-11-02,0,,,Baño,Sin venta
+BAN-08,2026-11-09,2.0,,90.0,Baño,Minorista
+BAN-08,2026-11-16,1.0,,90.0,Baño,Minorista
+BAN-09,2026-08-10,0,,,Baño,Sin venta
+BAN-09,2026-08-17,7.0,,102.86,Baño,Minorista
+BAN-09,2026-08-24,0,,,Baño,Sin venta
+BAN-09,2026-08-31,0,,,Baño,Sin venta
+BAN-09,2026-09-07,0,,,Baño,Sin venta
+BAN-09,2026-09-14,0,,,Baño,Sin venta
+BAN-09,2026-09-21,0,,,Baño,Sin venta
+BAN-09,2026-09-28,23.0,,93.04,Baño,Mayorista/Minorista
+BAN-09,2026-10-05,2.0,,97.5,Baño,Minorista
+BAN-09,2026-10-12,2.0,,102.5,Baño,Minorista
+BAN-09,2026-10-19,4.0,,115.0,Baño,Minorista
+BAN-09,2026-10-26,1.0,,110.0,Baño,Minorista
+BAN-09,2026-11-02,5.0,,106.0,Baño,Minorista
+BAN-09,2026-11-09,1.0,,120.0,Baño,Minorista
+BAN-09,2026-11-16,1.0,,120.0,Baño,Minorista
+COC-01,2026-08-10,0,,,Cocina,Sin venta
+COC-01,2026-08-17,0,,,Cocina,Sin venta
+COC-01,2026-08-24,0,,,Cocina,Sin venta
+COC-01,2026-08-31,0,,,Cocina,Sin venta
+COC-01,2026-09-07,0,,,Cocina,Sin venta
+COC-01,2026-09-14,0,,,Cocina,Sin venta
+COC-01,2026-09-21,12.0,,55.0,Cocina,Minorista
+COC-01,2026-09-28,0,,,Cocina,Sin venta
+COC-01,2026-10-05,0,,,Cocina,Sin venta
+COC-01,2026-10-12,0,,,Cocina,Sin venta
+COC-01,2026-10-19,0,,,Cocina,Sin venta
+COC-01,2026-10-26,0,,,Cocina,Sin venta
+COC-01,2026-11-02,0,,,Cocina,Sin venta
+COC-01,2026-11-09,0,,,Cocina,Sin venta
+COC-01,2026-11-16,0,,,Cocina,Sin venta
+COC-02,2026-08-10,2.0,,10.0,Cocina,Minorista
+COC-02,2026-08-17,0,,,Cocina,Sin venta
+COC-02,2026-08-24,0,,,Cocina,Sin venta
+COC-02,2026-08-31,0,,,Cocina,Sin venta
+COC-02,2026-09-07,15.0,,30.0,Cocina,Mayorista
+COC-02,2026-09-14,0,,,Cocina,Sin venta
+COC-02,2026-09-21,0,,,Cocina,Sin venta
+COC-02,2026-09-28,0,,,Cocina,Sin venta
+COC-02,2026-10-05,0,,,Cocina,Sin venta
+COC-02,2026-10-12,0,,,Cocina,Sin venta
+COC-02,2026-10-19,0,,,Cocina,Sin venta
+COC-02,2026-10-26,0,,,Cocina,Sin venta
+COC-02,2026-11-02,0,,,Cocina,Sin venta
+COC-02,2026-11-09,0,,,Cocina,Sin venta
+COC-02,2026-11-16,0,,,Cocina,Sin venta
+COC-03,2026-08-10,0,,,Cocina,Sin venta
+COC-03,2026-08-17,20.0,,77.0,Cocina,Mayorista
+COC-03,2026-08-24,0,,,Cocina,Sin venta
+COC-03,2026-08-31,1.0,,130.0,Cocina,Minorista
+COC-03,2026-09-07,0,,,Cocina,Sin venta
+COC-03,2026-09-14,0,,,Cocina,Sin venta
+COC-03,2026-09-21,0,,,Cocina,Sin venta
+COC-03,2026-09-28,0,,,Cocina,Sin venta
+COC-03,2026-10-05,0,,,Cocina,Sin venta
+COC-03,2026-10-12,0,,,Cocina,Sin venta
+COC-03,2026-10-19,0,,,Cocina,Sin venta
+COC-03,2026-10-26,0,,,Cocina,Sin venta
+COC-03,2026-11-02,0,,,Cocina,Sin venta
+COC-03,2026-11-09,0,,,Cocina,Sin venta
+COC-03,2026-11-16,0,,,Cocina,Sin venta
+COC-04,2026-08-10,0,,,Cocina,Sin venta
+COC-04,2026-08-17,0,,,Cocina,Sin venta
+COC-04,2026-08-24,16.0,,70.5,Cocina,Mayorista
+COC-04,2026-08-31,3.0,,83.33,Cocina,Minorista
+COC-04,2026-09-07,0,,,Cocina,Sin venta
+COC-04,2026-09-14,2.0,,67.5,Cocina,Minorista
+COC-04,2026-09-21,1.0,,70.0,Cocina,Minorista
+COC-04,2026-09-28,32.0,,55.03,Cocina,Mayorista
+COC-04,2026-10-05,2.0,,70.0,Cocina,Minorista
+COC-04,2026-10-12,0,,,Cocina,Sin venta
+COC-04,2026-10-19,0,,,Cocina,Sin venta
+COC-04,2026-10-26,0,,,Cocina,Sin venta
+COC-04,2026-11-02,0,,,Cocina,Sin venta
+COC-04,2026-11-09,0,,,Cocina,Sin venta
+COC-04,2026-11-16,0,,,Cocina,Sin venta
+COC-05,2026-08-10,0,,,Cocina,Sin venta
+COC-05,2026-08-17,0,,,Cocina,Sin venta
+COC-05,2026-08-24,1.0,,100.0,Cocina,Minorista
+COC-05,2026-08-31,19.0,,95.26,Cocina,Minorista
+COC-05,2026-09-07,7.0,,97.86,Cocina,Minorista
+COC-05,2026-09-14,6.0,,93.0,Cocina,Minorista
+COC-05,2026-09-21,1.0,,99.0,Cocina,Minorista
+COC-05,2026-09-28,15.0,,87.0,Cocina,Mayorista/Minorista
+COC-05,2026-10-05,1.0,,99.0,Cocina,Minorista
+COC-05,2026-10-12,5.0,,95.4,Cocina,Minorista
+COC-05,2026-10-19,12.0,,84.0,Cocina,Mayorista
+COC-05,2026-10-26,1.0,,99.0,Cocina,Minorista
+COC-05,2026-11-02,0,,,Cocina,Sin venta
+COC-05,2026-11-09,7.0,,90.43,Cocina,Minorista
+COC-05,2026-11-16,0,,,Cocina,Sin venta
+COC-06,2026-08-10,0,,,Cocina,Sin venta
+COC-06,2026-08-17,0,,,Cocina,Sin venta
+COC-06,2026-08-24,0,,,Cocina,Sin venta
+COC-06,2026-08-31,0,,,Cocina,Sin venta
+COC-06,2026-09-07,8.0,,28.75,Cocina,Mayorista/Minorista
+COC-06,2026-09-14,1.0,,35.0,Cocina,Minorista
+COC-06,2026-09-21,0,,,Cocina,Sin venta
+COC-06,2026-09-28,7.0,,26.43,Cocina,Mayorista/Minorista
+COC-06,2026-10-05,0,,,Cocina,Sin venta
+COC-06,2026-10-12,60.0,,23.0,Cocina,Mayorista
+COC-06,2026-10-19,0,,,Cocina,Sin venta
+COC-06,2026-10-26,0,,,Cocina,Sin venta
+COC-06,2026-11-02,0,,,Cocina,Sin venta
+COC-06,2026-11-09,7.0,,25.0,Cocina,Mayorista
+COC-06,2026-11-16,0,,,Cocina,Sin venta
+COC-07,2026-08-10,0,,,Cocina,Sin venta
+COC-07,2026-08-17,0,,,Cocina,Sin venta
+COC-07,2026-08-24,0,,,Cocina,Sin venta
+COC-07,2026-08-31,0,,,Cocina,Sin venta
+COC-07,2026-09-07,1.0,,100.0,Cocina,Minorista
+COC-07,2026-09-14,1.0,,130.0,Cocina,Minorista
+COC-07,2026-09-21,0,,,Cocina,Sin venta
+COC-07,2026-09-28,0,,,Cocina,Sin venta
+COC-07,2026-10-05,0,,,Cocina,Sin venta
+COC-07,2026-10-12,0,,,Cocina,Sin venta
+COC-07,2026-10-19,0,,,Cocina,Sin venta
+COC-07,2026-10-26,1.0,,99.0,Cocina,Minorista
+COC-07,2026-11-02,0,,,Cocina,Sin venta
+COC-07,2026-11-09,0,,,Cocina,Sin venta
+COC-07,2026-11-16,0,,,Cocina,Sin venta
+COC-08,2026-08-10,3.0,,150.0,Cocina,Minorista
+COC-08,2026-08-17,0,,,Cocina,Sin venta
+COC-08,2026-08-24,1.0,,150.0,Cocina,Minorista
+COC-08,2026-08-31,3.0,,150.0,Cocina,Minorista
+COC-08,2026-09-07,3.0,,41.0,Cocina,Mayorista
+COC-08,2026-09-14,0,,,Cocina,Sin venta
+COC-08,2026-09-21,0,,,Cocina,Sin venta
+COC-08,2026-09-28,1.0,,60.0,Cocina,Minorista
+COC-08,2026-10-05,0,,,Cocina,Sin venta
+COC-08,2026-10-12,1.0,,60.0,Cocina,Minorista
+COC-08,2026-10-19,0,,,Cocina,Sin venta
+COC-08,2026-10-26,0,,,Cocina,Sin venta
+COC-08,2026-11-02,1.0,,50.0,Cocina,Minorista
+COC-08,2026-11-09,1.0,,50.0,Cocina,Minorista
+COC-08,2026-11-16,1.0,,120.0,Cocina,Minorista
+COC-09,2026-08-10,0,,,Cocina,Sin venta
+COC-09,2026-08-17,0,,,Cocina,Sin venta
+COC-09,2026-08-24,0,,,Cocina,Sin venta
+COC-09,2026-08-31,0,,,Cocina,Sin venta
+COC-09,2026-09-07,17.0,,93.47,Cocina,Mayorista/Minorista
+COC-09,2026-09-14,1.0,,100.0,Cocina,Minorista
+COC-09,2026-09-21,0,,,Cocina,Sin venta
+COC-09,2026-09-28,18.0,,98.78,Cocina,Mayorista/Minorista
+COC-09,2026-10-05,3.0,,115.0,Cocina,Minorista
+COC-09,2026-10-12,2.0,,115.0,Cocina,Minorista
+COC-09,2026-10-19,13.0,,87.54,Cocina,Mayorista/Minorista
+COC-09,2026-10-26,1.0,,130.0,Cocina,Minorista
+COC-09,2026-11-02,1.0,,130.0,Cocina,Minorista
+COC-09,2026-11-09,7.0,,110.71,Cocina,Mayorista/Minorista
+COC-09,2026-11-16,0,,,Cocina,Sin venta
+COC-10,2026-08-10,0,,,Cocina,Sin venta
+COC-10,2026-08-17,0,,,Cocina,Sin venta
+COC-10,2026-08-24,0,,,Cocina,Sin venta
+COC-10,2026-08-31,9.0,,134.0,Cocina,Mayorista/Minorista
+COC-10,2026-09-07,4.0,,155.0,Cocina,Minorista
+COC-10,2026-09-14,0,,,Cocina,Sin venta
+COC-10,2026-09-21,0,,,Cocina,Sin venta
+COC-10,2026-09-28,0,,,Cocina,Sin venta
+COC-10,2026-10-05,0,,,Cocina,Sin venta
+COC-10,2026-10-12,0,,,Cocina,Sin venta
+COC-10,2026-10-19,0,,,Cocina,Sin venta
+COC-10,2026-10-26,0,,,Cocina,Sin venta
+COC-10,2026-11-02,0,,,Cocina,Sin venta
+COC-10,2026-11-09,3.0,,114.0,Cocina,Mayorista
+COC-10,2026-11-16,0,,,Cocina,Sin venta
+COC-11,2026-08-10,0,,,Cocina,Sin venta
+COC-11,2026-08-17,0,,,Cocina,Sin venta
+COC-11,2026-08-24,0,,,Cocina,Sin venta
+COC-11,2026-08-31,0,,,Cocina,Sin venta
+COC-11,2026-09-07,0,,,Cocina,Sin venta
+COC-11,2026-09-14,0,,,Cocina,Sin venta
+COC-11,2026-09-21,0,,,Cocina,Sin venta
+COC-11,2026-09-28,7.0,,120.0,Cocina,Mayorista
+COC-11,2026-10-05,0,,,Cocina,Sin venta
+COC-11,2026-10-12,1.0,,130.0,Cocina,Minorista
+COC-11,2026-10-19,19.0,,112.68,Cocina,Mayorista/Minorista
+COC-11,2026-10-26,0,,,Cocina,Sin venta
+COC-11,2026-11-02,37.0,,112.86,Cocina,Mayorista/Minorista
+COC-11,2026-11-09,4.0,,120.0,Cocina,Minorista
+COC-11,2026-11-16,0,,,Cocina,Sin venta
+COC-12,2026-08-10,0,,,Cocina,Sin venta
+COC-12,2026-08-17,0,,,Cocina,Sin venta
+COC-12,2026-08-24,0,,,Cocina,Sin venta
+COC-12,2026-08-31,0,,,Cocina,Sin venta
+COC-12,2026-09-07,0,,,Cocina,Sin venta
+COC-12,2026-09-14,0,,,Cocina,Sin venta
+COC-12,2026-09-21,0,,,Cocina,Sin venta
+COC-12,2026-09-28,0,,,Cocina,Sin venta
+COC-12,2026-10-05,0,,,Cocina,Sin venta
+COC-12,2026-10-12,0,,,Cocina,Sin venta
+COC-12,2026-10-19,0,,,Cocina,Sin venta
+COC-12,2026-10-26,0,,,Cocina,Sin venta
+COC-12,2026-11-02,4.0,,245.0,Cocina,Mayorista
+COC-12,2026-11-09,1.0,,270.0,Cocina,Minorista
+COC-12,2026-11-16,3.0,,260.0,Cocina,Minorista
+COC-13,2026-08-10,0,,,Cocina,Sin venta
+COC-13,2026-08-17,0,,,Cocina,Sin venta
+COC-13,2026-08-24,0,,,Cocina,Sin venta
+COC-13,2026-08-31,0,,,Cocina,Sin venta
+COC-13,2026-09-07,1.0,,170.0,Cocina,Minorista
+COC-13,2026-09-14,1.0,,170.0,Cocina,Minorista
+COC-13,2026-09-21,0,,,Cocina,Sin venta
+COC-13,2026-09-28,0,,,Cocina,Sin venta
+COC-13,2026-10-05,0,,,Cocina,Sin venta
+COC-13,2026-10-12,0,,,Cocina,Sin venta
+COC-13,2026-10-19,0,,,Cocina,Sin venta
+COC-13,2026-10-26,0,,,Cocina,Sin venta
+COC-13,2026-11-02,0,,,Cocina,Sin venta
+COC-13,2026-11-09,0,,,Cocina,Sin venta
+COC-13,2026-11-16,1.0,,170.0,Cocina,Minorista
+COC-14,2026-08-10,0,,,Cocina,Sin venta
+COC-14,2026-08-17,0,,,Cocina,Sin venta
+COC-14,2026-08-24,0,,,Cocina,Sin venta
+COC-14,2026-08-31,0,,,Cocina,Sin venta
+COC-14,2026-09-07,30.0,,68.0,Cocina,Mayorista
+COC-14,2026-09-14,0,,,Cocina,Sin venta
+COC-14,2026-09-21,0,,,Cocina,Sin venta
+COC-14,2026-09-28,0,,,Cocina,Sin venta
+COC-14,2026-10-05,0,,,Cocina,Sin venta
+COC-14,2026-10-12,0,,,Cocina,Sin venta
+COC-14,2026-10-19,13.0,,67.46,Cocina,Mayorista
+COC-14,2026-10-26,0,,,Cocina,Sin venta
+COC-14,2026-11-02,0,,,Cocina,Sin venta
+COC-14,2026-11-09,14.0,,69.5,Cocina,Mayorista/Minorista
+COC-14,2026-11-16,0,,,Cocina,Sin venta
+COC-15,2026-08-10,0,,,Cocina,Sin venta
+COC-15,2026-08-17,4.0,,0.0,Cocina,Minorista
+COC-15,2026-08-24,0,,,Cocina,Sin venta
+COC-15,2026-08-31,0,,,Cocina,Sin venta
+COC-15,2026-09-07,0,,,Cocina,Sin venta
+COC-15,2026-09-14,0,,,Cocina,Sin venta
+COC-15,2026-09-21,0,,,Cocina,Sin venta
+COC-15,2026-09-28,0,,,Cocina,Sin venta
+COC-15,2026-10-05,0,,,Cocina,Sin venta
+COC-15,2026-10-12,0,,,Cocina,Sin venta
+COC-15,2026-10-19,0,,,Cocina,Sin venta
+COC-15,2026-10-26,0,,,Cocina,Sin venta
+COC-15,2026-11-02,0,,,Cocina,Sin venta
+COC-15,2026-11-09,0,,,Cocina,Sin venta
+COC-15,2026-11-16,0,,,Cocina,Sin venta
+COC-16,2026-08-10,0,,,Cocina,Sin venta
+COC-16,2026-08-17,0,,,Cocina,Sin venta
+COC-16,2026-08-24,0,,,Cocina,Sin venta
+COC-16,2026-08-31,0,,,Cocina,Sin venta
+COC-16,2026-09-07,2.0,,55.0,Cocina,Minorista
+COC-16,2026-09-14,1.0,,55.0,Cocina,Minorista
+COC-16,2026-09-21,0,,,Cocina,Sin venta
+COC-16,2026-09-28,0,,,Cocina,Sin venta
+COC-16,2026-10-05,1.0,,50.0,Cocina,Minorista
+COC-16,2026-10-12,3.0,,40.0,Cocina,Minorista
+COC-16,2026-10-19,0,,,Cocina,Sin venta
+COC-16,2026-10-26,0,,,Cocina,Sin venta
+COC-16,2026-11-02,0,,,Cocina,Sin venta
+COC-16,2026-11-09,0,,,Cocina,Sin venta
+COC-16,2026-11-16,6.0,,40.0,Cocina,Minorista
+COC-17,2026-08-10,0,,,Cocina,Sin venta
+COC-17,2026-08-17,0,,,Cocina,Sin venta
+COC-17,2026-08-24,0,,,Cocina,Sin venta
+COC-17,2026-08-31,0,,,Cocina,Sin venta
+COC-17,2026-09-07,0,,,Cocina,Sin venta
+COC-17,2026-09-14,0,,,Cocina,Sin venta
+COC-17,2026-09-21,0,,,Cocina,Sin venta
+COC-17,2026-09-28,0,,,Cocina,Sin venta
+COC-17,2026-10-05,1.0,,45.0,Cocina,Minorista
+COC-17,2026-10-12,0,,,Cocina,Sin venta
+COC-17,2026-10-19,0,,,Cocina,Sin venta
+COC-17,2026-10-26,0,,,Cocina,Sin venta
+COC-17,2026-11-02,0,,,Cocina,Sin venta
+COC-17,2026-11-09,0,,,Cocina,Sin venta
+COC-17,2026-11-16,0,,,Cocina,Sin venta
+COC-18,2026-08-10,6.0,,63.0,Cocina,Mayorista
+COC-18,2026-08-17,1.0,,85.0,Cocina,Minorista
+COC-18,2026-08-24,0,,,Cocina,Sin venta
+COC-18,2026-08-31,0,,,Cocina,Sin venta
+COC-18,2026-09-07,0,,,Cocina,Sin venta
+COC-18,2026-09-14,0,,,Cocina,Sin venta
+COC-18,2026-09-21,0,,,Cocina,Sin venta
+COC-18,2026-09-28,0,,,Cocina,Sin venta
+COC-18,2026-10-05,0,,,Cocina,Sin venta
+COC-18,2026-10-12,0,,,Cocina,Sin venta
+COC-18,2026-10-19,0,,,Cocina,Sin venta
+COC-18,2026-10-26,0,,,Cocina,Sin venta
+COC-18,2026-11-02,0,,,Cocina,Sin venta
+COC-18,2026-11-09,0,,,Cocina,Sin venta
+COC-18,2026-11-16,0,,,Cocina,Sin venta
+COC-19,2026-08-10,1.0,,90.0,Cocina,Minorista
+COC-19,2026-08-17,0,,,Cocina,Sin venta
+COC-19,2026-08-24,0,,,Cocina,Sin venta
+COC-19,2026-08-31,0,,,Cocina,Sin venta
+COC-19,2026-09-07,0,,,Cocina,Sin venta
+COC-19,2026-09-14,0,,,Cocina,Sin venta
+COC-19,2026-09-21,0,,,Cocina,Sin venta
+COC-19,2026-09-28,7.0,,140.0,Cocina,Minorista
+COC-19,2026-10-05,2.0,,92.5,Cocina,Minorista
+COC-19,2026-10-12,1.0,,90.0,Cocina,Minorista
+COC-19,2026-10-19,3.0,,85.0,Cocina,Minorista
+COC-19,2026-10-26,0,,,Cocina,Sin venta
+COC-19,2026-11-02,0,,,Cocina,Sin venta
+COC-19,2026-11-09,0,,,Cocina,Sin venta
+COC-19,2026-11-16,0,,,Cocina,Sin venta
+COC-20,2026-08-10,0,,,Cocina,Sin venta
+COC-20,2026-08-17,0,,,Cocina,Sin venta
+COC-20,2026-08-24,0,,,Cocina,Sin venta
+COC-20,2026-08-31,0,,,Cocina,Sin venta
+COC-20,2026-09-07,0,,,Cocina,Sin venta
+COC-20,2026-09-14,0,,,Cocina,Sin venta
+COC-20,2026-09-21,6.0,,95.0,Cocina,Minorista
+COC-20,2026-09-28,0,,,Cocina,Sin venta
+COC-20,2026-10-05,3.0,,93.33,Cocina,Minorista
+COC-20,2026-10-12,3.0,,95.0,Cocina,Minorista
+COC-20,2026-10-19,3.0,,95.0,Cocina,Minorista
+COC-20,2026-10-26,0,,,Cocina,Sin venta
+COC-20,2026-11-02,10.0,,188.0,Cocina,Mayorista
+COC-20,2026-11-09,0,,,Cocina,Sin venta
+COC-20,2026-11-16,0,,,Cocina,Sin venta
+COC-21,2026-08-10,0,,,Cocina,Sin venta
+COC-21,2026-08-17,0,,,Cocina,Sin venta
+COC-21,2026-08-24,0,,,Cocina,Sin venta
+COC-21,2026-08-31,0,,,Cocina,Sin venta
+COC-21,2026-09-07,0,,,Cocina,Sin venta
+COC-21,2026-09-14,0,,,Cocina,Sin venta
+COC-21,2026-09-21,0,,,Cocina,Sin venta
+COC-21,2026-09-28,0,,,Cocina,Sin venta
+COC-21,2026-10-05,0,,,Cocina,Sin venta
+COC-21,2026-10-12,7.0,,62.14,Cocina,Minorista
+COC-21,2026-10-19,12.0,,61.25,Cocina,Minorista
+COC-21,2026-10-26,3.0,,63.33,Cocina,Minorista
+COC-21,2026-11-02,3.0,,60.0,Cocina,Minorista
+COC-21,2026-11-09,0,,,Cocina,Sin venta
+COC-21,2026-11-16,1.0,,60.0,Cocina,Minorista
+COC-22,2026-08-10,2.0,,40.0,Cocina,Minorista
+COC-22,2026-08-17,0,,,Cocina,Sin venta
+COC-22,2026-08-24,0,,,Cocina,Sin venta
+COC-22,2026-08-31,0,,,Cocina,Sin venta
+COC-22,2026-09-07,0,,,Cocina,Sin venta
+COC-22,2026-09-14,0,,,Cocina,Sin venta
+COC-22,2026-09-21,0,,,Cocina,Sin venta
+COC-22,2026-09-28,0,,,Cocina,Sin venta
+COC-22,2026-10-05,0,,,Cocina,Sin venta
+COC-22,2026-10-12,0,,,Cocina,Sin venta
+COC-22,2026-10-19,0,,,Cocina,Sin venta
+COC-22,2026-10-26,0,,,Cocina,Sin venta
+COC-22,2026-11-02,0,,,Cocina,Sin venta
+COC-22,2026-11-09,0,,,Cocina,Sin venta
+COC-22,2026-11-16,0,,,Cocina,Sin venta
+COC-23,2026-08-10,1.0,,40.0,Cocina,Minorista
+COC-23,2026-08-17,3.0,,35.0,Cocina,Mayorista
+COC-23,2026-08-24,0,,,Cocina,Sin venta
+COC-23,2026-08-31,5.0,,40.0,Cocina,Minorista
+COC-23,2026-09-07,0,,,Cocina,Sin venta
+COC-23,2026-09-14,1.0,,40.0,Cocina,Minorista
+COC-23,2026-09-21,0,,,Cocina,Sin venta
+COC-23,2026-09-28,0,,,Cocina,Sin venta
+COC-23,2026-10-05,0,,,Cocina,Sin venta
+COC-23,2026-10-12,0,,,Cocina,Sin venta
+COC-23,2026-10-19,0,,,Cocina,Sin venta
+COC-23,2026-10-26,0,,,Cocina,Sin venta
+COC-23,2026-11-02,0,,,Cocina,Sin venta
+COC-23,2026-11-09,0,,,Cocina,Sin venta
+COC-23,2026-11-16,0,,,Cocina,Sin venta
+COC-24,2026-08-10,0,,,Cocina,Sin venta
+COC-24,2026-08-17,0,,,Cocina,Sin venta
+COC-24,2026-08-24,0,,,Cocina,Sin venta
+COC-24,2026-08-31,0,,,Cocina,Sin venta
+COC-24,2026-09-07,0,,,Cocina,Sin venta
+COC-24,2026-09-14,0,,,Cocina,Sin venta
+COC-24,2026-09-21,0,,,Cocina,Sin venta
+COC-24,2026-09-28,0,,,Cocina,Sin venta
+COC-24,2026-10-05,0,,,Cocina,Sin venta
+COC-24,2026-10-12,3.0,,100.0,Cocina,Minorista
+COC-24,2026-10-19,0,,,Cocina,Sin venta
+COC-24,2026-10-26,0,,,Cocina,Sin venta
+COC-24,2026-11-02,0,,,Cocina,Sin venta
+COC-24,2026-11-09,0,,,Cocina,Sin venta
+COC-24,2026-11-16,0,,,Cocina,Sin venta
+COC-25,2026-08-10,0,,,Cocina,Sin venta
+COC-25,2026-08-17,0,,,Cocina,Sin venta
+COC-25,2026-08-24,0,,,Cocina,Sin venta
+COC-25,2026-08-31,0,,,Cocina,Sin venta
+COC-25,2026-09-07,0,,,Cocina,Sin venta
+COC-25,2026-09-14,0,,,Cocina,Sin venta
+COC-25,2026-09-21,0,,,Cocina,Sin venta
+COC-25,2026-09-28,0,,,Cocina,Sin venta
+COC-25,2026-10-05,0,,,Cocina,Sin venta
+COC-25,2026-10-12,2.0,,75.0,Cocina,Minorista
+COC-25,2026-10-19,2.0,,75.0,Cocina,Minorista
+COC-25,2026-10-26,0,,,Cocina,Sin venta
+COC-25,2026-11-02,0,,,Cocina,Sin venta
+COC-25,2026-11-09,0,,,Cocina,Sin venta
+COC-25,2026-11-16,0,,,Cocina,Sin venta
+COC-26,2026-08-10,0,,,Cocina,Sin venta
+COC-26,2026-08-17,0,,,Cocina,Sin venta
+COC-26,2026-08-24,11.0,,46.73,Cocina,Mayorista/Minorista
+COC-26,2026-08-31,0,,,Cocina,Sin venta
+COC-26,2026-09-07,3.0,,36.67,Cocina,Minorista
+COC-26,2026-09-14,0,,,Cocina,Sin venta
+COC-26,2026-09-21,0,,,Cocina,Sin venta
+COC-26,2026-09-28,3.0,,46.0,Cocina,Mayorista
+COC-26,2026-10-05,0,,,Cocina,Sin venta
+COC-26,2026-10-12,3.0,,100.0,Cocina,Minorista
+COC-26,2026-10-19,40.0,,46.0,Cocina,Mayorista
+COC-26,2026-10-26,3.0,,50.0,Cocina,Minorista
+COC-26,2026-11-02,0,,,Cocina,Sin venta
+COC-26,2026-11-09,0,,,Cocina,Sin venta
+COC-26,2026-11-16,0,,,Cocina,Sin venta
+COC-27,2026-08-10,6.0,,56.0,Cocina,Mayorista
+COC-27,2026-08-17,0,,,Cocina,Sin venta
+COC-27,2026-08-24,0,,,Cocina,Sin venta
+COC-27,2026-08-31,0,,,Cocina,Sin venta
+COC-27,2026-09-07,0,,,Cocina,Sin venta
+COC-27,2026-09-14,0,,,Cocina,Sin venta
+COC-27,2026-09-21,0,,,Cocina,Sin venta
+COC-27,2026-09-28,0,,,Cocina,Sin venta
+COC-27,2026-10-05,1.0,,70.0,Cocina,Minorista
+COC-27,2026-10-12,0,,,Cocina,Sin venta
+COC-27,2026-10-19,0,,,Cocina,Sin venta
+COC-27,2026-10-26,0,,,Cocina,Sin venta
+COC-27,2026-11-02,0,,,Cocina,Sin venta
+COC-27,2026-11-09,1.0,,65.0,Cocina,Minorista
+COC-27,2026-11-16,1.0,,65.0,Cocina,Minorista
+COC-28,2026-08-10,8.0,,95.0,Cocina,Mayorista
+COC-28,2026-08-17,0,,,Cocina,Sin venta
+COC-28,2026-08-24,0,,,Cocina,Sin venta
+COC-28,2026-08-31,0,,,Cocina,Sin venta
+COC-28,2026-09-07,12.0,,94.0,Cocina,Mayorista
+COC-28,2026-09-14,0,,,Cocina,Sin venta
+COC-28,2026-09-21,0,,,Cocina,Sin venta
+COC-28,2026-09-28,0,,,Cocina,Sin venta
+COC-28,2026-10-05,0,,,Cocina,Sin venta
+COC-28,2026-10-12,1.0,,110.0,Cocina,Minorista
+COC-28,2026-10-19,0,,,Cocina,Sin venta
+COC-28,2026-10-26,0,,,Cocina,Sin venta
+COC-28,2026-11-02,0,,,Cocina,Sin venta
+COC-28,2026-11-09,1.0,,100.0,Cocina,Minorista
+COC-28,2026-11-16,1.0,,100.0,Cocina,Minorista
+COC-29,2026-08-10,1.0,,60.0,Cocina,Minorista
+COC-29,2026-08-17,0,,,Cocina,Sin venta
+COC-29,2026-08-24,0,,,Cocina,Sin venta
+COC-29,2026-08-31,0,,,Cocina,Sin venta
+COC-29,2026-09-07,0,,,Cocina,Sin venta
+COC-29,2026-09-14,0,,,Cocina,Sin venta
+COC-29,2026-09-21,0,,,Cocina,Sin venta
+COC-29,2026-09-28,0,,,Cocina,Sin venta
+COC-29,2026-10-05,0,,,Cocina,Sin venta
+COC-29,2026-10-12,0,,,Cocina,Sin venta
+COC-29,2026-10-19,0,,,Cocina,Sin venta
+COC-29,2026-10-26,0,,,Cocina,Sin venta
+COC-29,2026-11-02,0,,,Cocina,Sin venta
+COC-29,2026-11-09,0,,,Cocina,Sin venta
+COC-29,2026-11-16,0,,,Cocina,Sin venta
+COC-30,2026-08-10,0,,,Cocina,Sin venta
+COC-30,2026-08-17,0,,,Cocina,Sin venta
+COC-30,2026-08-24,0,,,Cocina,Sin venta
+COC-30,2026-08-31,0,,,Cocina,Sin venta
+COC-30,2026-09-07,0,,,Cocina,Sin venta
+COC-30,2026-09-14,0,,,Cocina,Sin venta
+COC-30,2026-09-21,0,,,Cocina,Sin venta
+COC-30,2026-09-28,0,,,Cocina,Sin venta
+COC-30,2026-10-05,0,,,Cocina,Sin venta
+COC-30,2026-10-12,2.0,,100.0,Cocina,Minorista
+COC-30,2026-10-19,0,,,Cocina,Sin venta
+COC-30,2026-10-26,0,,,Cocina,Sin venta
+COC-30,2026-11-02,0,,,Cocina,Sin venta
+COC-30,2026-11-09,1.0,,65.0,Cocina,Minorista
+COC-30,2026-11-16,1.0,,115.0,Cocina,Minorista
+COC-31,2026-08-10,0,,,Cocina,Sin venta
+COC-31,2026-08-17,0,,,Cocina,Sin venta
+COC-31,2026-08-24,0,,,Cocina,Sin venta
+COC-31,2026-08-31,0,,,Cocina,Sin venta
+COC-31,2026-09-07,0,,,Cocina,Sin venta
+COC-31,2026-09-14,0,,,Cocina,Sin venta
+COC-31,2026-09-21,0,,,Cocina,Sin venta
+COC-31,2026-09-28,0,,,Cocina,Sin venta
+COC-31,2026-10-05,0,,,Cocina,Sin venta
+COC-31,2026-10-12,0,,,Cocina,Sin venta
+COC-31,2026-10-19,0,,,Cocina,Sin venta
+COC-31,2026-10-26,0,,,Cocina,Sin venta
+COC-31,2026-11-02,0,,,Cocina,Sin venta
+COC-31,2026-11-09,1.0,,75.0,Cocina,Minorista
+COC-31,2026-11-16,0,,,Cocina,Sin venta
+COC-32,2026-08-10,0,,,Cocina,Sin venta
+COC-32,2026-08-17,1.0,,40.0,Cocina,Minorista
+COC-32,2026-08-24,0,,,Cocina,Sin venta
+COC-32,2026-08-31,0,,,Cocina,Sin venta
+COC-32,2026-09-07,0,,,Cocina,Sin venta
+COC-32,2026-09-14,1.0,,90.0,Cocina,Minorista
+COC-32,2026-09-21,0,,,Cocina,Sin venta
+COC-32,2026-09-28,0,,,Cocina,Sin venta
+COC-32,2026-10-05,0,,,Cocina,Sin venta
+COC-32,2026-10-12,0,,,Cocina,Sin venta
+COC-32,2026-10-19,0,,,Cocina,Sin venta
+COC-32,2026-10-26,0,,,Cocina,Sin venta
+COC-32,2026-11-02,0,,,Cocina,Sin venta
+COC-32,2026-11-09,8.0,,40.0,Cocina,Minorista
+COC-32,2026-11-16,0,,,Cocina,Sin venta
+COC-33,2026-08-10,0,,,Cocina,Sin venta
+COC-33,2026-08-17,3.0,,96.67,Cocina,Minorista
+COC-33,2026-08-24,0,,,Cocina,Sin venta
+COC-33,2026-08-31,0,,,Cocina,Sin venta
+COC-33,2026-09-07,1.0,,90.0,Cocina,Minorista
+COC-33,2026-09-14,0,,,Cocina,Sin venta
+COC-33,2026-09-21,0,,,Cocina,Sin venta
+COC-33,2026-09-28,1.0,,60.0,Cocina,Minorista
+COC-33,2026-10-05,0,,,Cocina,Sin venta
+COC-33,2026-10-12,0,,,Cocina,Sin venta
+COC-33,2026-10-19,0,,,Cocina,Sin venta
+COC-33,2026-10-26,0,,,Cocina,Sin venta
+COC-33,2026-11-02,0,,,Cocina,Sin venta
+COC-33,2026-11-09,2.0,,85.0,Cocina,Minorista
+COC-33,2026-11-16,0,,,Cocina,Sin venta
+COC-34,2026-08-10,0,,,Cocina,Sin venta
+COC-34,2026-08-17,0,,,Cocina,Sin venta
+COC-34,2026-08-24,0,,,Cocina,Sin venta
+COC-34,2026-08-31,0,,,Cocina,Sin venta
+COC-34,2026-09-07,0,,,Cocina,Sin venta
+COC-34,2026-09-14,0,,,Cocina,Sin venta
+COC-34,2026-09-21,3.0,,65.0,Cocina,Minorista
+COC-34,2026-09-28,0,,,Cocina,Sin venta
+COC-34,2026-10-05,0,,,Cocina,Sin venta
+COC-34,2026-10-12,0,,,Cocina,Sin venta
+COC-34,2026-10-19,0,,,Cocina,Sin venta
+COC-34,2026-10-26,0,,,Cocina,Sin venta
+COC-34,2026-11-02,0,,,Cocina,Sin venta
+COC-34,2026-11-09,0,,,Cocina,Sin venta
+COC-34,2026-11-16,0,,,Cocina,Sin venta
+ELE-01,2026-08-10,1.0,,90.0,Electrodomésticos,Minorista
+ELE-01,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-09-07,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-01,2026-11-16,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-08-10,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-08-31,1.0,,45.0,Electrodomésticos,Minorista
+ELE-02,2026-09-07,7.0,,32.0,Electrodomésticos,Mayorista
+ELE-02,2026-09-14,57.0,,31.58,Electrodomésticos,Minorista
+ELE-02,2026-09-21,1.0,,60.0,Electrodomésticos,Minorista
+ELE-02,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-02,2026-11-16,3.0,,87.0,Electrodomésticos,Minorista
+ELE-03,2026-08-10,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-09-07,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-03,2026-11-16,1.0,,60.0,Electrodomésticos,Minorista
+ELE-04,2026-08-10,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-09-07,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-04,2026-11-16,4.0,,12.5,Electrodomésticos,Minorista
+ELE-05,2026-08-10,24.0,,55.71,Electrodomésticos,Mayorista/Minorista
+ELE-05,2026-08-17,24.0,,53.33,Electrodomésticos,Mayorista/Minorista
+ELE-05,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-05,2026-08-31,4.0,,49.0,Electrodomésticos,Mayorista
+ELE-05,2026-09-07,0,,,Electrodomésticos,Sin venta
+ELE-05,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-05,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-05,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-05,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-05,2026-10-12,16.0,,50.0,Electrodomésticos,Mayorista
+ELE-05,2026-10-19,39.0,,52.15,Electrodomésticos,Mayorista/Minorista
+ELE-05,2026-10-26,3.0,,60.0,Electrodomésticos,Minorista
+ELE-05,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-05,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-05,2026-11-16,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-08-10,1.0,,220.0,Electrodomésticos,Minorista
+ELE-06,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-09-07,2.0,,220.0,Electrodomésticos,Minorista
+ELE-06,2026-09-14,3.0,,220.0,Electrodomésticos,Minorista
+ELE-06,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-10-12,3.0,,210.0,Electrodomésticos,Minorista
+ELE-06,2026-10-19,9.0,,176.0,Electrodomésticos,Mayorista
+ELE-06,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-06,2026-11-16,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-08-10,1.0,,80.0,Electrodomésticos,Minorista
+ELE-07,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-09-07,1.0,,55.0,Electrodomésticos,Minorista
+ELE-07,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-10-19,32.0,,65.0,Electrodomésticos,Mayorista
+ELE-07,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-07,2026-11-16,2.0,,50.0,Electrodomésticos,Minorista
+ELE-08,2026-08-10,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-09-07,6.0,,40.0,Electrodomésticos,Mayorista
+ELE-08,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-10-12,4.0,,30.0,Electrodomésticos,Minorista
+ELE-08,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-08,2026-11-16,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-08-10,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-09-07,17.0,,63.06,Electrodomésticos,Mayorista/Minorista
+ELE-09,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-09-28,2.0,,80.0,Electrodomésticos,Minorista
+ELE-09,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-09,2026-11-16,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-08-10,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-09-07,1.0,,250.0,Electrodomésticos,Minorista
+ELE-10,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-10,2026-11-16,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-08-10,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-09-07,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-10-05,1.0,,170.0,Electrodomésticos,Minorista
+ELE-11,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-11,2026-11-16,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-08-10,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-08-24,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-08-31,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-09-07,1.0,,45.0,Electrodomésticos,Minorista
+ELE-12,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-09-28,1.0,,50.0,Electrodomésticos,Minorista
+ELE-12,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-11-02,1.0,,35.0,Electrodomésticos,Minorista
+ELE-12,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-12,2026-11-16,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-08-10,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-08-17,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-08-24,3.0,,61.0,Electrodomésticos,Minorista
+ELE-13,2026-08-31,1.0,,61.0,Electrodomésticos,Minorista
+ELE-13,2026-09-07,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-09-14,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-09-21,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-09-28,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-10-05,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-10-12,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-10-19,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-10-26,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-11-02,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-11-09,0,,,Electrodomésticos,Sin venta
+ELE-13,2026-11-16,0,,,Electrodomésticos,Sin venta
+HOG-01,2026-08-10,13.0,,39.15,Hogar y decoración,Mayorista/Minorista
+HOG-01,2026-08-17,4.0,,50.0,Hogar y decoración,Minorista
+HOG-01,2026-08-24,3.0,,50.0,Hogar y decoración,Minorista
+HOG-01,2026-08-31,5.0,,40.5,Hogar y decoración,Minorista
+HOG-01,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-01,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-08-10,2.0,,15.0,Hogar y decoración,Minorista
+HOG-02,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-02,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-08-10,2.0,,45.0,Hogar y decoración,Minorista
+HOG-03,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-09-07,2.0,,50.0,Hogar y decoración,Minorista
+HOG-03,2026-09-14,1.0,,50.0,Hogar y decoración,Minorista
+HOG-03,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-03,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-04,2026-11-09,1.0,,60.0,Hogar y decoración,Minorista
+HOG-04,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-08-10,1.0,,60.0,Hogar y decoración,Minorista
+HOG-05,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-05,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-08-24,3.0,,70.0,Hogar y decoración,Minorista
+HOG-06,2026-08-31,1.0,,70.0,Hogar y decoración,Minorista
+HOG-06,2026-09-07,3.0,,63.0,Hogar y decoración,Minorista
+HOG-06,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-10-05,2.0,,70.0,Hogar y decoración,Minorista
+HOG-06,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-06,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-08-24,1.0,,35.0,Hogar y decoración,Minorista
+HOG-07,2026-08-31,10.0,,40.0,Hogar y decoración,Minorista
+HOG-07,2026-09-07,3.0,,29.67,Hogar y decoración,Minorista
+HOG-07,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-07,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-08-10,3.0,,35.0,Hogar y decoración,Minorista
+HOG-08,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-08,2026-11-09,8.0,,52.25,Hogar y decoración,Mayorista/Minorista
+HOG-08,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-10-19,18.0,,174.0,Hogar y decoración,Mayorista
+HOG-09,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-11-02,9.0,,172.44,Hogar y decoración,Mayorista/Minorista
+HOG-09,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-09,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-09-07,9.0,,147.0,Hogar y decoración,Mayorista
+HOG-10,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-09-28,31.0,,49.52,Hogar y decoración,Mayorista/Minorista
+HOG-10,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-10-12,9.0,,49.0,Hogar y decoración,Mayorista
+HOG-10,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-10,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-08-17,3.0,,108.0,Hogar y decoración,Mayorista
+HOG-11,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-11-02,2.0,,100.0,Hogar y decoración,Minorista
+HOG-11,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-11,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-12,2026-11-02,2.0,,100.0,Hogar y decoración,Minorista
+HOG-12,2026-11-09,4.0,,94.75,Hogar y decoración,Minorista
+HOG-12,2026-11-16,1.0,,100.0,Hogar y decoración,Minorista
+HOG-13,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-13,2026-11-02,3.0,,166.67,Hogar y decoración,Minorista
+HOG-13,2026-11-09,3.0,,153.33,Hogar y decoración,Mayorista/Minorista
+HOG-13,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-09-14,1.0,,120.0,Hogar y decoración,Minorista
+HOG-14,2026-09-21,3.0,,108.0,Hogar y decoración,Minorista
+HOG-14,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-10-12,1.0,,110.0,Hogar y decoración,Minorista
+HOG-14,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-14,2026-11-02,30.0,,89.0,Hogar y decoración,Mayorista
+HOG-14,2026-11-09,1.0,,93.0,Hogar y decoración,Mayorista
+HOG-14,2026-11-16,3.0,,93.0,Hogar y decoración,Mayorista
+HOG-15,2026-08-10,1.0,,105.0,Hogar y decoración,Minorista
+HOG-15,2026-08-17,13.0,,103.08,Hogar y decoración,Mayorista/Minorista
+HOG-15,2026-08-24,2.0,,110.0,Hogar y decoración,Minorista
+HOG-15,2026-08-31,11.0,,108.64,Hogar y decoración,Minorista
+HOG-15,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-15,2026-09-14,5.0,,118.0,Hogar y decoración,Minorista
+HOG-15,2026-09-21,10.0,,69.0,Hogar y decoración,Minorista
+HOG-15,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-15,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-15,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-15,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-15,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-15,2026-11-02,1.0,,85.0,Hogar y decoración,Minorista
+HOG-15,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-15,2026-11-16,1.0,,100.0,Hogar y decoración,Minorista
+HOG-16,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-08-24,1.0,,65.0,Hogar y decoración,Minorista
+HOG-16,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-09-21,2.0,,0.0,Hogar y decoración,Minorista
+HOG-16,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-16,2026-11-02,2.0,,165.0,Hogar y decoración,Minorista
+HOG-16,2026-11-09,21.0,,29.0,Hogar y decoración,Mayorista
+HOG-16,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-08-10,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-10-12,1.0,,85.0,Hogar y decoración,Minorista
+HOG-17,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-17,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-08-10,1.0,,80.0,Hogar y decoración,Minorista
+HOG-18,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-18,2026-11-16,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-08-10,3.0,,85.0,Hogar y decoración,Minorista
+HOG-19,2026-08-17,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-08-24,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-08-31,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-09-07,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-09-14,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-09-21,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-09-28,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-10-05,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-10-12,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-10-19,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-10-26,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-11-02,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-11-09,0,,,Hogar y decoración,Sin venta
+HOG-19,2026-11-16,0,,,Hogar y decoración,Sin venta
+LAV-01,2026-08-10,1.0,,185.0,Lavandería y limpieza,Minorista
+LAV-01,2026-08-17,1.0,,190.0,Lavandería y limpieza,Minorista
+LAV-01,2026-08-24,12.0,,152.92,Lavandería y limpieza,Mayorista/Minorista
+LAV-01,2026-08-31,4.0,,150.0,Lavandería y limpieza,Mayorista
+LAV-01,2026-09-07,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-09-28,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-10-05,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-10-12,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-10-19,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+LAV-01,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-08-10,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-09-07,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-09-21,6.0,,88.0,Lavandería y limpieza,Minorista
+LAV-02,2026-09-28,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-10-05,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-10-12,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-10-19,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+LAV-02,2026-11-16,1.0,,100.0,Lavandería y limpieza,Minorista
+LAV-03,2026-08-10,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-09-07,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-09-28,16.0,,73.0,Lavandería y limpieza,Mayorista
+LAV-03,2026-10-05,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-10-12,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-10-19,13.0,,78.08,Lavandería y limpieza,Mayorista/Minorista
+LAV-03,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-11-02,8.0,,76.0,Lavandería y limpieza,Mayorista
+LAV-03,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+LAV-03,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-08-10,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-09-07,16.0,,125.0,Lavandería y limpieza,Mayorista
+LAV-04,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-09-28,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-10-05,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-10-12,2.0,,110.0,Lavandería y limpieza,Minorista
+LAV-04,2026-10-19,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-10-26,1.0,,90.0,Lavandería y limpieza,Minorista
+LAV-04,2026-11-02,1.0,,50.0,Lavandería y limpieza,Minorista
+LAV-04,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+LAV-04,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+LAV-05,2026-08-10,25.0,,77.72,Lavandería y limpieza,Mayorista/Minorista
+LAV-05,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+LAV-05,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+LAV-05,2026-08-31,4.0,,85.0,Lavandería y limpieza,Minorista
+LAV-05,2026-09-07,2.0,,90.0,Lavandería y limpieza,Minorista
+LAV-05,2026-09-14,7.0,,64.29,Lavandería y limpieza,Minorista
+LAV-05,2026-09-21,3.0,,65.0,Lavandería y limpieza,Minorista
+LAV-05,2026-09-28,0,,,Lavandería y limpieza,Sin venta
+LAV-05,2026-10-05,3.0,,66.67,Lavandería y limpieza,Minorista
+LAV-05,2026-10-12,0,,,Lavandería y limpieza,Sin venta
+LAV-05,2026-10-19,5.0,,67.2,Lavandería y limpieza,Mayorista/Minorista
+LAV-05,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+LAV-05,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+LAV-05,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+LAV-05,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-08-10,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-09-07,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-09-28,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-10-05,2.0,,70.0,Lavandería y limpieza,Minorista
+LAV-06,2026-10-12,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-10-19,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+LAV-06,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+LAV-07,2026-08-10,19.0,,77.89,Lavandería y limpieza,Mayorista/Minorista
+LAV-07,2026-08-17,1.0,,80.0,Lavandería y limpieza,Minorista
+LAV-07,2026-08-24,1.0,,110.0,Lavandería y limpieza,Minorista
+LAV-07,2026-08-31,6.0,,78.0,Lavandería y limpieza,Mayorista
+LAV-07,2026-09-07,0,,,Lavandería y limpieza,Sin venta
+LAV-07,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+LAV-07,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+LAV-07,2026-09-28,8.0,,80.25,Lavandería y limpieza,Mayorista/Minorista
+LAV-07,2026-10-05,1.0,,90.0,Lavandería y limpieza,Minorista
+LAV-07,2026-10-12,0,,,Lavandería y limpieza,Sin venta
+LAV-07,2026-10-19,1.0,,90.0,Lavandería y limpieza,Minorista
+LAV-07,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+LAV-07,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+LAV-07,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+LAV-07,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-08-10,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-09-07,27.0,,92.22,Lavandería y limpieza,Mayorista/Minorista
+LAV-08,2026-09-14,1.0,,110.0,Lavandería y limpieza,Minorista
+LAV-08,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-09-28,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-10-05,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-10-12,2.0,,100.0,Lavandería y limpieza,Minorista
+LAV-08,2026-10-19,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+LAV-08,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+LAV-09,2026-08-10,24.0,,105.5,Lavandería y limpieza,Mayorista/Minorista
+LAV-09,2026-08-17,16.0,,120.44,Lavandería y limpieza,Mayorista/Minorista
+LAV-09,2026-08-24,10.0,,114.7,Lavandería y limpieza,Mayorista/Minorista
+LAV-09,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+LAV-09,2026-09-07,24.0,,105.0,Lavandería y limpieza,Mayorista
+LAV-09,2026-09-14,1.0,,140.0,Lavandería y limpieza,Minorista
+LAV-09,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+LAV-09,2026-09-28,2.0,,140.0,Lavandería y limpieza,Minorista
+LAV-09,2026-10-05,0,,,Lavandería y limpieza,Sin venta
+LAV-09,2026-10-12,2.0,,130.0,Lavandería y limpieza,Minorista
+LAV-09,2026-10-19,0,,,Lavandería y limpieza,Sin venta
+LAV-09,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+LAV-09,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+LAV-09,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+LAV-09,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-08-10,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-09-07,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-09-28,32.0,,128.0,Lavandería y limpieza,Mayorista
+LAV-10,2026-10-05,1.0,,190.0,Lavandería y limpieza,Minorista
+LAV-10,2026-10-12,16.0,,128.0,Lavandería y limpieza,Mayorista
+LAV-10,2026-10-19,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+LAV-10,2026-11-09,16.0,,128.0,Lavandería y limpieza,Mayorista
+LAV-10,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+ROP-01,2026-08-10,22.0,,104.82,Roperos,Mayorista/Minorista
+ROP-01,2026-08-17,10.0,,118.0,Roperos,Mayorista/Minorista
+ROP-01,2026-08-24,3.0,,107.0,Roperos,Minorista
+ROP-01,2026-08-31,5.0,,142.0,Roperos,Minorista
+ROP-01,2026-09-07,32.0,,109.56,Roperos,Mayorista/Minorista
+ROP-01,2026-09-14,0,,,Roperos,Sin venta
+ROP-01,2026-09-21,0,,,Roperos,Sin venta
+ROP-01,2026-09-28,8.0,,128.75,Roperos,Mayorista/Minorista
+ROP-01,2026-10-05,2.0,,140.0,Roperos,Minorista
+ROP-01,2026-10-12,2.0,,140.0,Roperos,Minorista
+ROP-01,2026-10-19,2.0,,140.0,Roperos,Minorista
+ROP-01,2026-10-26,0,,,Roperos,Sin venta
+ROP-01,2026-11-02,0,,,Roperos,Sin venta
+ROP-01,2026-11-09,1.0,,140.0,Roperos,Minorista
+ROP-01,2026-11-16,0,,,Roperos,Sin venta
+ROP-02,2026-08-10,0,,,Roperos,Sin venta
+ROP-02,2026-08-17,30.0,,139.83,Roperos,Mayorista/Minorista
+ROP-02,2026-08-24,6.0,,170.0,Roperos,Minorista
+ROP-02,2026-08-31,18.0,,149.72,Roperos,Mayorista/Minorista
+ROP-02,2026-09-07,25.0,,138.24,Roperos,Mayorista/Minorista
+ROP-02,2026-09-14,1.0,,170.0,Roperos,Minorista
+ROP-02,2026-09-21,0,,,Roperos,Sin venta
+ROP-02,2026-09-28,5.0,,170.0,Roperos,Minorista
+ROP-02,2026-10-05,1.0,,160.0,Roperos,Minorista
+ROP-02,2026-10-12,10.0,,133.0,Roperos,Mayorista
+ROP-02,2026-10-19,8.0,,139.75,Roperos,Mayorista/Minorista
+ROP-02,2026-10-26,3.0,,135.0,Roperos,Mayorista
+ROP-02,2026-11-02,6.0,,133.0,Roperos,Mayorista
+ROP-02,2026-11-09,3.0,,160.0,Roperos,Minorista
+ROP-02,2026-11-16,6.0,,133.0,Roperos,Mayorista
+TER-01,2026-08-10,66.0,,37.48,Termos y tomatodos,Mayorista
+TER-01,2026-08-17,3.0,,39.0,Termos y tomatodos,Mayorista
+TER-01,2026-08-24,0,,,Termos y tomatodos,Sin venta
+TER-01,2026-08-31,7.0,,45.0,Termos y tomatodos,Minorista
+TER-01,2026-09-07,25.0,,37.0,Termos y tomatodos,Mayorista
+TER-01,2026-09-14,3.0,,40.0,Termos y tomatodos,Minorista
+TER-01,2026-09-21,0,,,Termos y tomatodos,Sin venta
+TER-01,2026-09-28,13.0,,37.0,Termos y tomatodos,Mayorista
+TER-01,2026-10-05,0,,,Termos y tomatodos,Sin venta
+TER-01,2026-10-12,6.0,,50.0,Termos y tomatodos,Minorista
+TER-01,2026-10-19,46.0,,37.0,Termos y tomatodos,Mayorista
+TER-01,2026-10-26,0,,,Termos y tomatodos,Sin venta
+TER-01,2026-11-02,0,,,Termos y tomatodos,Sin venta
+TER-01,2026-11-09,3.0,,52.0,Termos y tomatodos,Mayorista
+TER-01,2026-11-16,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-08-10,6.0,,53.33,Termos y tomatodos,Mayorista/Minorista
+TER-02,2026-08-17,6.0,,49.0,Termos y tomatodos,Mayorista
+TER-02,2026-08-24,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-08-31,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-09-07,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-09-14,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-09-21,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-09-28,37.0,,34.3,Termos y tomatodos,Mayorista
+TER-02,2026-10-05,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-10-12,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-10-19,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-10-26,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-11-02,0,,,Termos y tomatodos,Sin venta
+TER-02,2026-11-09,50.0,,50.0,Termos y tomatodos,Mayorista
+TER-02,2026-11-16,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-08-10,3.0,,60.0,Termos y tomatodos,Minorista
+TER-03,2026-08-17,8.0,,60.0,Termos y tomatodos,Minorista
+TER-03,2026-08-24,1.0,,84.0,Termos y tomatodos,Minorista
+TER-03,2026-08-31,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-09-07,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-09-14,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-09-21,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-09-28,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-10-05,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-10-12,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-10-19,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-10-26,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-11-02,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-11-09,0,,,Termos y tomatodos,Sin venta
+TER-03,2026-11-16,2.0,,65.0,Termos y tomatodos,Minorista
+TER-04,2026-08-10,4.0,,59.0,Termos y tomatodos,Mayorista
+TER-04,2026-08-17,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-08-24,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-08-31,2.0,,65.0,Termos y tomatodos,Minorista
+TER-04,2026-09-07,13.0,,45.0,Termos y tomatodos,Mayorista
+TER-04,2026-09-14,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-09-21,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-09-28,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-10-05,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-10-12,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-10-19,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-10-26,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-11-02,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-11-09,0,,,Termos y tomatodos,Sin venta
+TER-04,2026-11-16,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-08-10,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-08-17,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-08-24,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-08-31,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-09-07,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-09-14,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-09-21,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-09-28,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-10-05,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-10-12,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-10-19,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-10-26,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-11-02,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-11-09,0,,,Termos y tomatodos,Sin venta
+TER-05,2026-11-16,1.0,,80.0,Termos y tomatodos,Minorista
+TER-06,2026-08-10,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-08-17,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-08-24,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-08-31,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-09-07,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-09-14,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-09-21,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-09-28,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-10-05,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-10-12,1.0,,70.0,Termos y tomatodos,Minorista
+TER-06,2026-10-19,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-10-26,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-11-02,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-11-09,0,,,Termos y tomatodos,Sin venta
+TER-06,2026-11-16,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-08-10,9.0,,31.78,Termos y tomatodos,Mayorista/Minorista
+TER-07,2026-08-17,9.0,,33.33,Termos y tomatodos,Mayorista
+TER-07,2026-08-24,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-08-31,3.0,,60.0,Termos y tomatodos,Minorista
+TER-07,2026-09-07,13.0,,44.46,Termos y tomatodos,Mayorista/Minorista
+TER-07,2026-09-14,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-09-21,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-09-28,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-10-05,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-10-12,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-10-19,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-10-26,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-11-02,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-11-09,0,,,Termos y tomatodos,Sin venta
+TER-07,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V006,2026-08-10,0,,,Zapateros,Sin venta
+V006,2026-08-17,0,,,Zapateros,Sin venta
+V006,2026-08-24,0,,,Zapateros,Sin venta
+V006,2026-08-31,0,,,Zapateros,Sin venta
+V006,2026-09-07,0,,,Zapateros,Sin venta
+V006,2026-09-14,0,,,Zapateros,Sin venta
+V006,2026-09-21,0,,,Zapateros,Sin venta
+V006,2026-09-28,48.0,,96.0,Zapateros,Mayorista
+V006,2026-10-05,0,,,Zapateros,Sin venta
+V006,2026-10-12,0,,,Zapateros,Sin venta
+V006,2026-10-19,0,,,Zapateros,Sin venta
+V006,2026-10-26,0,,,Zapateros,Sin venta
+V006,2026-11-02,10.0,,132.0,Zapateros,Mayorista
+V006,2026-11-09,0,,,Zapateros,Sin venta
+V006,2026-11-16,0,,,Zapateros,Sin venta
+V011,2026-08-10,0,,,Hogar y decoración,Sin venta
+V011,2026-08-17,0,,,Hogar y decoración,Sin venta
+V011,2026-08-24,0,,,Hogar y decoración,Sin venta
+V011,2026-08-31,0,,,Hogar y decoración,Sin venta
+V011,2026-09-07,0,,,Hogar y decoración,Sin venta
+V011,2026-09-14,0,,,Hogar y decoración,Sin venta
+V011,2026-09-21,0,,,Hogar y decoración,Sin venta
+V011,2026-09-28,0,,,Hogar y decoración,Sin venta
+V011,2026-10-05,0,,,Hogar y decoración,Sin venta
+V011,2026-10-12,33.0,,50.06,Hogar y decoración,Mayorista
+V011,2026-10-19,28.0,,49.5,Hogar y decoración,Mayorista
+V011,2026-10-26,0,,,Hogar y decoración,Sin venta
+V011,2026-11-02,28.0,,49.5,Hogar y decoración,Mayorista
+V011,2026-11-09,0,,,Hogar y decoración,Sin venta
+V011,2026-11-16,0,,,Hogar y decoración,Sin venta
+V014,2026-08-10,10.0,,91.0,Hogar y decoración,Mayorista
+V014,2026-08-17,10.0,,101.0,Hogar y decoración,Mayorista
+V014,2026-08-24,10.0,,91.0,Hogar y decoración,Mayorista
+V014,2026-08-31,0,,,Hogar y decoración,Sin venta
+V014,2026-09-07,0,,,Hogar y decoración,Sin venta
+V014,2026-09-14,0,,,Hogar y decoración,Sin venta
+V014,2026-09-21,0,,,Hogar y decoración,Sin venta
+V014,2026-09-28,0,,,Hogar y decoración,Sin venta
+V014,2026-10-05,0,,,Hogar y decoración,Sin venta
+V014,2026-10-12,0,,,Hogar y decoración,Sin venta
+V014,2026-10-19,0,,,Hogar y decoración,Sin venta
+V014,2026-10-26,0,,,Hogar y decoración,Sin venta
+V014,2026-11-02,20.0,,68.0,Hogar y decoración,Mayorista
+V014,2026-11-09,0,,,Hogar y decoración,Sin venta
+V014,2026-11-16,3.0,,72.0,Hogar y decoración,Mayorista
+V017,2026-08-10,0,,,Baño,Sin venta
+V017,2026-08-17,0,,,Baño,Sin venta
+V017,2026-08-24,0,,,Baño,Sin venta
+V017,2026-08-31,0,,,Baño,Sin venta
+V017,2026-09-07,0,,,Baño,Sin venta
+V017,2026-09-14,0,,,Baño,Sin venta
+V017,2026-09-21,0,,,Baño,Sin venta
+V017,2026-09-28,0,,,Baño,Sin venta
+V017,2026-10-05,0,,,Baño,Sin venta
+V017,2026-10-12,0,,,Baño,Sin venta
+V017,2026-10-19,0,,,Baño,Sin venta
+V017,2026-10-26,0,,,Baño,Sin venta
+V017,2026-11-02,30.0,,99.0,Baño,Mayorista
+V017,2026-11-09,0,,,Baño,Sin venta
+V017,2026-11-16,0,,,Baño,Sin venta
+V024,2026-08-10,0,,,Cocina,Sin venta
+V024,2026-08-17,0,,,Cocina,Sin venta
+V024,2026-08-24,0,,,Cocina,Sin venta
+V024,2026-08-31,0,,,Cocina,Sin venta
+V024,2026-09-07,0,,,Cocina,Sin venta
+V024,2026-09-14,0,,,Cocina,Sin venta
+V024,2026-09-21,0,,,Cocina,Sin venta
+V024,2026-09-28,0,,,Cocina,Sin venta
+V024,2026-10-05,0,,,Cocina,Sin venta
+V024,2026-10-12,0,,,Cocina,Sin venta
+V024,2026-10-19,0,,,Cocina,Sin venta
+V024,2026-10-26,0,,,Cocina,Sin venta
+V024,2026-11-02,42.0,,51.79,Cocina,Mayorista
+V024,2026-11-09,24.0,,51.5,Cocina,Mayorista
+V024,2026-11-16,0,,,Cocina,Sin venta
+V025,2026-08-10,0,,,Cocina,Sin venta
+V025,2026-08-17,1.0,,150.0,Cocina,Mayorista
+V025,2026-08-24,20.0,,126.0,Cocina,Mayorista
+V025,2026-08-31,0,,,Cocina,Sin venta
+V025,2026-09-07,8.0,,145.0,Cocina,Mayorista
+V025,2026-09-14,0,,,Cocina,Sin venta
+V025,2026-09-21,0,,,Cocina,Sin venta
+V025,2026-09-28,0,,,Cocina,Sin venta
+V025,2026-10-05,0,,,Cocina,Sin venta
+V025,2026-10-12,0,,,Cocina,Sin venta
+V025,2026-10-19,0,,,Cocina,Sin venta
+V025,2026-10-26,0,,,Cocina,Sin venta
+V025,2026-11-02,0,,,Cocina,Sin venta
+V025,2026-11-09,0,,,Cocina,Sin venta
+V025,2026-11-16,0,,,Cocina,Sin venta
+V026,2026-08-10,0,,,Hogar y decoración,Sin venta
+V026,2026-08-17,0,,,Hogar y decoración,Sin venta
+V026,2026-08-24,0,,,Hogar y decoración,Sin venta
+V026,2026-08-31,0,,,Hogar y decoración,Sin venta
+V026,2026-09-07,0,,,Hogar y decoración,Sin venta
+V026,2026-09-14,0,,,Hogar y decoración,Sin venta
+V026,2026-09-21,0,,,Hogar y decoración,Sin venta
+V026,2026-09-28,0,,,Hogar y decoración,Sin venta
+V026,2026-10-05,0,,,Hogar y decoración,Sin venta
+V026,2026-10-12,0,,,Hogar y decoración,Sin venta
+V026,2026-10-19,30.0,,118.67,Hogar y decoración,Mayorista
+V026,2026-10-26,0,,,Hogar y decoración,Sin venta
+V026,2026-11-02,0,,,Hogar y decoración,Sin venta
+V026,2026-11-09,0,,,Hogar y decoración,Sin venta
+V026,2026-11-16,0,,,Hogar y decoración,Sin venta
+V030,2026-08-10,12.0,,69.0,Termos y tomatodos,Mayorista
+V030,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V030,2026-08-24,12.0,,67.0,Termos y tomatodos,Mayorista
+V030,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V030,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V030,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V030,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V030,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V030,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V030,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V030,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V030,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V030,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V030,2026-11-09,0,,,Termos y tomatodos,Sin venta
+V030,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V031,2026-08-10,0,,,Hogar y decoración,Sin venta
+V031,2026-08-17,0,,,Hogar y decoración,Sin venta
+V031,2026-08-24,0,,,Hogar y decoración,Sin venta
+V031,2026-08-31,0,,,Hogar y decoración,Sin venta
+V031,2026-09-07,24.0,,67.0,Hogar y decoración,Mayorista
+V031,2026-09-14,0,,,Hogar y decoración,Sin venta
+V031,2026-09-21,0,,,Hogar y decoración,Sin venta
+V031,2026-09-28,0,,,Hogar y decoración,Sin venta
+V031,2026-10-05,0,,,Hogar y decoración,Sin venta
+V031,2026-10-12,0,,,Hogar y decoración,Sin venta
+V031,2026-10-19,0,,,Hogar y decoración,Sin venta
+V031,2026-10-26,0,,,Hogar y decoración,Sin venta
+V031,2026-11-02,10.0,,89.0,Hogar y decoración,Mayorista
+V031,2026-11-09,1.0,,93.0,Hogar y decoración,Mayorista
+V031,2026-11-16,3.0,,93.0,Hogar y decoración,Mayorista
+V036,2026-08-10,0,,,Cocina,Sin venta
+V036,2026-08-17,0,,,Cocina,Sin venta
+V036,2026-08-24,0,,,Cocina,Sin venta
+V036,2026-08-31,0,,,Cocina,Sin venta
+V036,2026-09-07,0,,,Cocina,Sin venta
+V036,2026-09-14,0,,,Cocina,Sin venta
+V036,2026-09-21,0,,,Cocina,Sin venta
+V036,2026-09-28,0,,,Cocina,Sin venta
+V036,2026-10-05,0,,,Cocina,Sin venta
+V036,2026-10-12,0,,,Cocina,Sin venta
+V036,2026-10-19,16.0,,79.0,Cocina,Mayorista
+V036,2026-10-26,0,,,Cocina,Sin venta
+V036,2026-11-02,0,,,Cocina,Sin venta
+V036,2026-11-09,0,,,Cocina,Sin venta
+V036,2026-11-16,0,,,Cocina,Sin venta
+V037,2026-08-10,0,,,Cocina,Sin venta
+V037,2026-08-17,0,,,Cocina,Sin venta
+V037,2026-08-24,12.0,,65.0,Cocina,Mayorista
+V037,2026-08-31,0,,,Cocina,Sin venta
+V037,2026-09-07,0,,,Cocina,Sin venta
+V037,2026-09-14,0,,,Cocina,Sin venta
+V037,2026-09-21,0,,,Cocina,Sin venta
+V037,2026-09-28,0,,,Cocina,Sin venta
+V037,2026-10-05,0,,,Cocina,Sin venta
+V037,2026-10-12,0,,,Cocina,Sin venta
+V037,2026-10-19,36.0,,63.0,Cocina,Mayorista
+V037,2026-10-26,0,,,Cocina,Sin venta
+V037,2026-11-02,0,,,Cocina,Sin venta
+V037,2026-11-09,0,,,Cocina,Sin venta
+V037,2026-11-16,0,,,Cocina,Sin venta
+V039,2026-08-10,0,,,Zapateros,Sin venta
+V039,2026-08-17,0,,,Zapateros,Sin venta
+V039,2026-08-24,0,,,Zapateros,Sin venta
+V039,2026-08-31,0,,,Zapateros,Sin venta
+V039,2026-09-07,24.0,,122.67,Zapateros,Mayorista
+V039,2026-09-14,0,,,Zapateros,Sin venta
+V039,2026-09-21,0,,,Zapateros,Sin venta
+V039,2026-09-28,0,,,Zapateros,Sin venta
+V039,2026-10-05,0,,,Zapateros,Sin venta
+V039,2026-10-12,0,,,Zapateros,Sin venta
+V039,2026-10-19,0,,,Zapateros,Sin venta
+V039,2026-10-26,0,,,Zapateros,Sin venta
+V039,2026-11-02,0,,,Zapateros,Sin venta
+V039,2026-11-09,0,,,Zapateros,Sin venta
+V039,2026-11-16,0,,,Zapateros,Sin venta
+V040,2026-08-10,0,,,Termos y tomatodos,Sin venta
+V040,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V040,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V040,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V040,2026-09-07,25.0,,58.0,Termos y tomatodos,Mayorista
+V040,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V040,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V040,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V040,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V040,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V040,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V040,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V040,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V040,2026-11-09,25.0,,58.0,Termos y tomatodos,Mayorista
+V040,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V041,2026-08-10,0,,,Hogar y decoración,Sin venta
+V041,2026-08-17,0,,,Hogar y decoración,Sin venta
+V041,2026-08-24,0,,,Hogar y decoración,Sin venta
+V041,2026-08-31,0,,,Hogar y decoración,Sin venta
+V041,2026-09-07,0,,,Hogar y decoración,Sin venta
+V041,2026-09-14,0,,,Hogar y decoración,Sin venta
+V041,2026-09-21,0,,,Hogar y decoración,Sin venta
+V041,2026-09-28,0,,,Hogar y decoración,Sin venta
+V041,2026-10-05,0,,,Hogar y decoración,Sin venta
+V041,2026-10-12,0,,,Hogar y decoración,Sin venta
+V041,2026-10-19,0,,,Hogar y decoración,Sin venta
+V041,2026-10-26,0,,,Hogar y decoración,Sin venta
+V041,2026-11-02,0,,,Hogar y decoración,Sin venta
+V041,2026-11-09,16.0,,76.0,Hogar y decoración,Mayorista
+V041,2026-11-16,0,,,Hogar y decoración,Sin venta
+V054,2026-08-10,0,,,Electrodomésticos,Sin venta
+V054,2026-08-17,0,,,Electrodomésticos,Sin venta
+V054,2026-08-24,0,,,Electrodomésticos,Sin venta
+V054,2026-08-31,0,,,Electrodomésticos,Sin venta
+V054,2026-09-07,0,,,Electrodomésticos,Sin venta
+V054,2026-09-14,0,,,Electrodomésticos,Sin venta
+V054,2026-09-21,0,,,Electrodomésticos,Sin venta
+V054,2026-09-28,0,,,Electrodomésticos,Sin venta
+V054,2026-10-05,0,,,Electrodomésticos,Sin venta
+V054,2026-10-12,0,,,Electrodomésticos,Sin venta
+V054,2026-10-19,9.0,,161.67,Electrodomésticos,Mayorista
+V054,2026-10-26,0,,,Electrodomésticos,Sin venta
+V054,2026-11-02,0,,,Electrodomésticos,Sin venta
+V054,2026-11-09,0,,,Electrodomésticos,Sin venta
+V054,2026-11-16,0,,,Electrodomésticos,Sin venta
+V055,2026-08-10,0,,,Zapateros,Sin venta
+V055,2026-08-17,12.0,,97.0,Zapateros,Mayorista
+V055,2026-08-24,0,,,Zapateros,Sin venta
+V055,2026-08-31,0,,,Zapateros,Sin venta
+V055,2026-09-07,0,,,Zapateros,Sin venta
+V055,2026-09-14,0,,,Zapateros,Sin venta
+V055,2026-09-21,0,,,Zapateros,Sin venta
+V055,2026-09-28,0,,,Zapateros,Sin venta
+V055,2026-10-05,0,,,Zapateros,Sin venta
+V055,2026-10-12,0,,,Zapateros,Sin venta
+V055,2026-10-19,0,,,Zapateros,Sin venta
+V055,2026-10-26,0,,,Zapateros,Sin venta
+V055,2026-11-02,0,,,Zapateros,Sin venta
+V055,2026-11-09,0,,,Zapateros,Sin venta
+V055,2026-11-16,0,,,Zapateros,Sin venta
+V059,2026-08-10,0,,,Hogar y decoración,Sin venta
+V059,2026-08-17,0,,,Hogar y decoración,Sin venta
+V059,2026-08-24,0,,,Hogar y decoración,Sin venta
+V059,2026-08-31,0,,,Hogar y decoración,Sin venta
+V059,2026-09-07,0,,,Hogar y decoración,Sin venta
+V059,2026-09-14,0,,,Hogar y decoración,Sin venta
+V059,2026-09-21,0,,,Hogar y decoración,Sin venta
+V059,2026-09-28,20.0,,95.0,Hogar y decoración,Mayorista
+V059,2026-10-05,0,,,Hogar y decoración,Sin venta
+V059,2026-10-12,0,,,Hogar y decoración,Sin venta
+V059,2026-10-19,0,,,Hogar y decoración,Sin venta
+V059,2026-10-26,0,,,Hogar y decoración,Sin venta
+V059,2026-11-02,0,,,Hogar y decoración,Sin venta
+V059,2026-11-09,0,,,Hogar y decoración,Sin venta
+V059,2026-11-16,0,,,Hogar y decoración,Sin venta
+V062,2026-08-10,0,,,Lavandería y limpieza,Sin venta
+V062,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+V062,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+V062,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+V062,2026-09-07,0,,,Lavandería y limpieza,Sin venta
+V062,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+V062,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+V062,2026-09-28,12.0,,160.5,Lavandería y limpieza,Mayorista
+V062,2026-10-05,0,,,Lavandería y limpieza,Sin venta
+V062,2026-10-12,0,,,Lavandería y limpieza,Sin venta
+V062,2026-10-19,0,,,Lavandería y limpieza,Sin venta
+V062,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+V062,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+V062,2026-11-09,10.0,,161.0,Lavandería y limpieza,Mayorista
+V062,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+V065,2026-08-10,0,,,Zapateros,Sin venta
+V065,2026-08-17,0,,,Zapateros,Sin venta
+V065,2026-08-24,0,,,Zapateros,Sin venta
+V065,2026-08-31,0,,,Zapateros,Sin venta
+V065,2026-09-07,15.0,,46.0,Zapateros,Mayorista
+V065,2026-09-14,0,,,Zapateros,Sin venta
+V065,2026-09-21,0,,,Zapateros,Sin venta
+V065,2026-09-28,10.0,,51.0,Zapateros,Mayorista
+V065,2026-10-05,0,,,Zapateros,Sin venta
+V065,2026-10-12,0,,,Zapateros,Sin venta
+V065,2026-10-19,0,,,Zapateros,Sin venta
+V065,2026-10-26,0,,,Zapateros,Sin venta
+V065,2026-11-02,0,,,Zapateros,Sin venta
+V065,2026-11-09,0,,,Zapateros,Sin venta
+V065,2026-11-16,0,,,Zapateros,Sin venta
+V066,2026-08-10,0,,,Cocina,Sin venta
+V066,2026-08-17,0,,,Cocina,Sin venta
+V066,2026-08-24,0,,,Cocina,Sin venta
+V066,2026-08-31,0,,,Cocina,Sin venta
+V066,2026-09-07,12.0,,44.0,Cocina,Mayorista
+V066,2026-09-14,0,,,Cocina,Sin venta
+V066,2026-09-21,0,,,Cocina,Sin venta
+V066,2026-09-28,0,,,Cocina,Sin venta
+V066,2026-10-05,0,,,Cocina,Sin venta
+V066,2026-10-12,0,,,Cocina,Sin venta
+V066,2026-10-19,0,,,Cocina,Sin venta
+V066,2026-10-26,0,,,Cocina,Sin venta
+V066,2026-11-02,0,,,Cocina,Sin venta
+V066,2026-11-09,0,,,Cocina,Sin venta
+V066,2026-11-16,0,,,Cocina,Sin venta
+V067,2026-08-10,9.0,,59.0,Termos y tomatodos,Mayorista
+V067,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V067,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V067,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V067,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V067,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V067,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V067,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V067,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V067,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V067,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V067,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V067,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V067,2026-11-09,0,,,Termos y tomatodos,Sin venta
+V067,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V068,2026-08-10,0,,,Hogar y decoración,Sin venta
+V068,2026-08-17,0,,,Hogar y decoración,Sin venta
+V068,2026-08-24,10.0,,101.0,Hogar y decoración,Mayorista
+V068,2026-08-31,0,,,Hogar y decoración,Sin venta
+V068,2026-09-07,0,,,Hogar y decoración,Sin venta
+V068,2026-09-14,0,,,Hogar y decoración,Sin venta
+V068,2026-09-21,0,,,Hogar y decoración,Sin venta
+V068,2026-09-28,0,,,Hogar y decoración,Sin venta
+V068,2026-10-05,0,,,Hogar y decoración,Sin venta
+V068,2026-10-12,0,,,Hogar y decoración,Sin venta
+V068,2026-10-19,0,,,Hogar y decoración,Sin venta
+V068,2026-10-26,0,,,Hogar y decoración,Sin venta
+V068,2026-11-02,0,,,Hogar y decoración,Sin venta
+V068,2026-11-09,0,,,Hogar y decoración,Sin venta
+V068,2026-11-16,0,,,Hogar y decoración,Sin venta
+V069,2026-08-10,0,,,Hogar y decoración,Sin venta
+V069,2026-08-17,0,,,Hogar y decoración,Sin venta
+V069,2026-08-24,0,,,Hogar y decoración,Sin venta
+V069,2026-08-31,0,,,Hogar y decoración,Sin venta
+V069,2026-09-07,0,,,Hogar y decoración,Sin venta
+V069,2026-09-14,0,,,Hogar y decoración,Sin venta
+V069,2026-09-21,0,,,Hogar y decoración,Sin venta
+V069,2026-09-28,10.0,,95.0,Hogar y decoración,Mayorista
+V069,2026-10-05,0,,,Hogar y decoración,Sin venta
+V069,2026-10-12,0,,,Hogar y decoración,Sin venta
+V069,2026-10-19,0,,,Hogar y decoración,Sin venta
+V069,2026-10-26,0,,,Hogar y decoración,Sin venta
+V069,2026-11-02,0,,,Hogar y decoración,Sin venta
+V069,2026-11-09,0,,,Hogar y decoración,Sin venta
+V069,2026-11-16,0,,,Hogar y decoración,Sin venta
+V070,2026-08-10,0,,,Cocina,Sin venta
+V070,2026-08-17,0,,,Cocina,Sin venta
+V070,2026-08-24,0,,,Cocina,Sin venta
+V070,2026-08-31,0,,,Cocina,Sin venta
+V070,2026-09-07,12.0,,79.0,Cocina,Mayorista
+V070,2026-09-14,0,,,Cocina,Sin venta
+V070,2026-09-21,0,,,Cocina,Sin venta
+V070,2026-09-28,0,,,Cocina,Sin venta
+V070,2026-10-05,0,,,Cocina,Sin venta
+V070,2026-10-12,0,,,Cocina,Sin venta
+V070,2026-10-19,0,,,Cocina,Sin venta
+V070,2026-10-26,0,,,Cocina,Sin venta
+V070,2026-11-02,0,,,Cocina,Sin venta
+V070,2026-11-09,0,,,Cocina,Sin venta
+V070,2026-11-16,0,,,Cocina,Sin venta
+V073,2026-08-10,0,,,Hogar y decoración,Sin venta
+V073,2026-08-17,0,,,Hogar y decoración,Sin venta
+V073,2026-08-24,0,,,Hogar y decoración,Sin venta
+V073,2026-08-31,0,,,Hogar y decoración,Sin venta
+V073,2026-09-07,0,,,Hogar y decoración,Sin venta
+V073,2026-09-14,0,,,Hogar y decoración,Sin venta
+V073,2026-09-21,0,,,Hogar y decoración,Sin venta
+V073,2026-09-28,0,,,Hogar y decoración,Sin venta
+V073,2026-10-05,0,,,Hogar y decoración,Sin venta
+V073,2026-10-12,12.0,,89.0,Hogar y decoración,Mayorista
+V073,2026-10-19,0,,,Hogar y decoración,Sin venta
+V073,2026-10-26,0,,,Hogar y decoración,Sin venta
+V073,2026-11-02,0,,,Hogar y decoración,Sin venta
+V073,2026-11-09,0,,,Hogar y decoración,Sin venta
+V073,2026-11-16,0,,,Hogar y decoración,Sin venta
+V074,2026-08-10,0,,,Termos y tomatodos,Sin venta
+V074,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V074,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V074,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V074,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V074,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V074,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V074,2026-09-28,7.0,,67.0,Termos y tomatodos,Mayorista
+V074,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V074,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V074,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V074,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V074,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V074,2026-11-09,0,,,Termos y tomatodos,Sin venta
+V074,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V078,2026-08-10,0,,,Electrodomésticos,Sin venta
+V078,2026-08-17,0,,,Electrodomésticos,Sin venta
+V078,2026-08-24,0,,,Electrodomésticos,Sin venta
+V078,2026-08-31,0,,,Electrodomésticos,Sin venta
+V078,2026-09-07,0,,,Electrodomésticos,Sin venta
+V078,2026-09-14,0,,,Electrodomésticos,Sin venta
+V078,2026-09-21,0,,,Electrodomésticos,Sin venta
+V078,2026-09-28,0,,,Electrodomésticos,Sin venta
+V078,2026-10-05,0,,,Electrodomésticos,Sin venta
+V078,2026-10-12,0,,,Electrodomésticos,Sin venta
+V078,2026-10-19,20.0,,42.0,Electrodomésticos,Mayorista
+V078,2026-10-26,0,,,Electrodomésticos,Sin venta
+V078,2026-11-02,0,,,Electrodomésticos,Sin venta
+V078,2026-11-09,0,,,Electrodomésticos,Sin venta
+V078,2026-11-16,0,,,Electrodomésticos,Sin venta
+V080,2026-08-10,0,,,Hogar y decoración,Sin venta
+V080,2026-08-17,0,,,Hogar y decoración,Sin venta
+V080,2026-08-24,0,,,Hogar y decoración,Sin venta
+V080,2026-08-31,0,,,Hogar y decoración,Sin venta
+V080,2026-09-07,15.0,,52.0,Hogar y decoración,Mayorista
+V080,2026-09-14,0,,,Hogar y decoración,Sin venta
+V080,2026-09-21,0,,,Hogar y decoración,Sin venta
+V080,2026-09-28,0,,,Hogar y decoración,Sin venta
+V080,2026-10-05,0,,,Hogar y decoración,Sin venta
+V080,2026-10-12,0,,,Hogar y decoración,Sin venta
+V080,2026-10-19,0,,,Hogar y decoración,Sin venta
+V080,2026-10-26,0,,,Hogar y decoración,Sin venta
+V080,2026-11-02,0,,,Hogar y decoración,Sin venta
+V080,2026-11-09,0,,,Hogar y decoración,Sin venta
+V080,2026-11-16,0,,,Hogar y decoración,Sin venta
+V081,2026-08-10,0,,,Hogar y decoración,Sin venta
+V081,2026-08-17,0,,,Hogar y decoración,Sin venta
+V081,2026-08-24,12.0,,95.0,Hogar y decoración,Mayorista
+V081,2026-08-31,0,,,Hogar y decoración,Sin venta
+V081,2026-09-07,0,,,Hogar y decoración,Sin venta
+V081,2026-09-14,0,,,Hogar y decoración,Sin venta
+V081,2026-09-21,0,,,Hogar y decoración,Sin venta
+V081,2026-09-28,0,,,Hogar y decoración,Sin venta
+V081,2026-10-05,0,,,Hogar y decoración,Sin venta
+V081,2026-10-12,0,,,Hogar y decoración,Sin venta
+V081,2026-10-19,0,,,Hogar y decoración,Sin venta
+V081,2026-10-26,0,,,Hogar y decoración,Sin venta
+V081,2026-11-02,0,,,Hogar y decoración,Sin venta
+V081,2026-11-09,0,,,Hogar y decoración,Sin venta
+V081,2026-11-16,0,,,Hogar y decoración,Sin venta
+V085,2026-08-10,0,,,Zapateros,Sin venta
+V085,2026-08-17,0,,,Zapateros,Sin venta
+V085,2026-08-24,0,,,Zapateros,Sin venta
+V085,2026-08-31,0,,,Zapateros,Sin venta
+V085,2026-09-07,12.0,,80.0,Zapateros,Mayorista
+V085,2026-09-14,0,,,Zapateros,Sin venta
+V085,2026-09-21,0,,,Zapateros,Sin venta
+V085,2026-09-28,0,,,Zapateros,Sin venta
+V085,2026-10-05,0,,,Zapateros,Sin venta
+V085,2026-10-12,0,,,Zapateros,Sin venta
+V085,2026-10-19,0,,,Zapateros,Sin venta
+V085,2026-10-26,0,,,Zapateros,Sin venta
+V085,2026-11-02,0,,,Zapateros,Sin venta
+V085,2026-11-09,0,,,Zapateros,Sin venta
+V085,2026-11-16,0,,,Zapateros,Sin venta
+V088,2026-08-10,0,,,Termos y tomatodos,Sin venta
+V088,2026-08-17,9.0,,21.0,Termos y tomatodos,Mayorista
+V088,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V088,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V088,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V088,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V088,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V088,2026-09-28,24.0,,23.0,Termos y tomatodos,Mayorista
+V088,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V088,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V088,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V088,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V088,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V088,2026-11-09,0,,,Termos y tomatodos,Sin venta
+V088,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V091,2026-08-10,0,,,Hogar y decoración,Sin venta
+V091,2026-08-17,0,,,Hogar y decoración,Sin venta
+V091,2026-08-24,0,,,Hogar y decoración,Sin venta
+V091,2026-08-31,0,,,Hogar y decoración,Sin venta
+V091,2026-09-07,0,,,Hogar y decoración,Sin venta
+V091,2026-09-14,0,,,Hogar y decoración,Sin venta
+V091,2026-09-21,0,,,Hogar y decoración,Sin venta
+V091,2026-09-28,0,,,Hogar y decoración,Sin venta
+V091,2026-10-05,0,,,Hogar y decoración,Sin venta
+V091,2026-10-12,0,,,Hogar y decoración,Sin venta
+V091,2026-10-19,0,,,Hogar y decoración,Sin venta
+V091,2026-10-26,0,,,Hogar y decoración,Sin venta
+V091,2026-11-02,3.0,,102.0,Hogar y decoración,Mayorista
+V091,2026-11-09,0,,,Hogar y decoración,Sin venta
+V091,2026-11-16,0,,,Hogar y decoración,Sin venta
+V092,2026-08-10,4.0,,40.0,Termos y tomatodos,Mayorista
+V092,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V092,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V092,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V092,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V092,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V092,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V092,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V092,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V092,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V092,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V092,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V092,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V092,2026-11-09,24.0,,37.0,Termos y tomatodos,Mayorista
+V092,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V094,2026-08-10,12.0,,57.0,Termos y tomatodos,Mayorista
+V094,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V094,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V094,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V094,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V094,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V094,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V094,2026-09-28,9.0,,58.0,Termos y tomatodos,Mayorista
+V094,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V094,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V094,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V094,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V094,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V094,2026-11-09,0,,,Termos y tomatodos,Sin venta
+V094,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V095,2026-08-10,0,,,Cocina,Sin venta
+V095,2026-08-17,0,,,Cocina,Sin venta
+V095,2026-08-24,0,,,Cocina,Sin venta
+V095,2026-08-31,0,,,Cocina,Sin venta
+V095,2026-09-07,0,,,Cocina,Sin venta
+V095,2026-09-14,0,,,Cocina,Sin venta
+V095,2026-09-21,0,,,Cocina,Sin venta
+V095,2026-09-28,0,,,Cocina,Sin venta
+V095,2026-10-05,0,,,Cocina,Sin venta
+V095,2026-10-12,0,,,Cocina,Sin venta
+V095,2026-10-19,50.0,,20.0,Cocina,Mayorista
+V095,2026-10-26,0,,,Cocina,Sin venta
+V095,2026-11-02,0,,,Cocina,Sin venta
+V095,2026-11-09,0,,,Cocina,Sin venta
+V095,2026-11-16,0,,,Cocina,Sin venta
+V097,2026-08-10,0,,,Termos y tomatodos,Sin venta
+V097,2026-08-17,3.0,,54.0,Termos y tomatodos,Mayorista
+V097,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V097,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V097,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V097,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V097,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V097,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V097,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V097,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V097,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V097,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V097,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V097,2026-11-09,4.0,,67.0,Termos y tomatodos,Mayorista
+V097,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V102,2026-08-10,0,,,Hogar y decoración,Sin venta
+V102,2026-08-17,0,,,Hogar y decoración,Sin venta
+V102,2026-08-24,0,,,Hogar y decoración,Sin venta
+V102,2026-08-31,0,,,Hogar y decoración,Sin venta
+V102,2026-09-07,0,,,Hogar y decoración,Sin venta
+V102,2026-09-14,0,,,Hogar y decoración,Sin venta
+V102,2026-09-21,0,,,Hogar y decoración,Sin venta
+V102,2026-09-28,0,,,Hogar y decoración,Sin venta
+V102,2026-10-05,0,,,Hogar y decoración,Sin venta
+V102,2026-10-12,12.0,,67.0,Hogar y decoración,Mayorista
+V102,2026-10-19,0,,,Hogar y decoración,Sin venta
+V102,2026-10-26,0,,,Hogar y decoración,Sin venta
+V102,2026-11-02,0,,,Hogar y decoración,Sin venta
+V102,2026-11-09,0,,,Hogar y decoración,Sin venta
+V102,2026-11-16,0,,,Hogar y decoración,Sin venta
+V103,2026-08-10,0,,,Termos y tomatodos,Sin venta
+V103,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V103,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V103,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V103,2026-09-07,6.0,,56.0,Termos y tomatodos,Mayorista
+V103,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V103,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V103,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V103,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V103,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V103,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V103,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V103,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V103,2026-11-09,0,,,Termos y tomatodos,Sin venta
+V103,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V104,2026-08-10,0,,,Lavandería y limpieza,Sin venta
+V104,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+V104,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+V104,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+V104,2026-09-07,0,,,Lavandería y limpieza,Sin venta
+V104,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+V104,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+V104,2026-09-28,0,,,Lavandería y limpieza,Sin venta
+V104,2026-10-05,0,,,Lavandería y limpieza,Sin venta
+V104,2026-10-12,0,,,Lavandería y limpieza,Sin venta
+V104,2026-10-19,75.0,,10.0,Lavandería y limpieza,Mayorista
+V104,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+V104,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+V104,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+V104,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+V105,2026-08-10,0,,,Hogar y decoración,Sin venta
+V105,2026-08-17,0,,,Hogar y decoración,Sin venta
+V105,2026-08-24,0,,,Hogar y decoración,Sin venta
+V105,2026-08-31,0,,,Hogar y decoración,Sin venta
+V105,2026-09-07,0,,,Hogar y decoración,Sin venta
+V105,2026-09-14,0,,,Hogar y decoración,Sin venta
+V105,2026-09-21,0,,,Hogar y decoración,Sin venta
+V105,2026-09-28,0,,,Hogar y decoración,Sin venta
+V105,2026-10-05,0,,,Hogar y decoración,Sin venta
+V105,2026-10-12,0,,,Hogar y decoración,Sin venta
+V105,2026-10-19,0,,,Hogar y decoración,Sin venta
+V105,2026-10-26,0,,,Hogar y decoración,Sin venta
+V105,2026-11-02,12.0,,44.0,Hogar y decoración,Mayorista
+V105,2026-11-09,0,,,Hogar y decoración,Sin venta
+V105,2026-11-16,0,,,Hogar y decoración,Sin venta
+V109,2026-08-10,0,,,Baño,Sin venta
+V109,2026-08-17,0,,,Baño,Sin venta
+V109,2026-08-24,0,,,Baño,Sin venta
+V109,2026-08-31,0,,,Baño,Sin venta
+V109,2026-09-07,0,,,Baño,Sin venta
+V109,2026-09-14,0,,,Baño,Sin venta
+V109,2026-09-21,0,,,Baño,Sin venta
+V109,2026-09-28,0,,,Baño,Sin venta
+V109,2026-10-05,0,,,Baño,Sin venta
+V109,2026-10-12,0,,,Baño,Sin venta
+V109,2026-10-19,0,,,Baño,Sin venta
+V109,2026-10-26,0,,,Baño,Sin venta
+V109,2026-11-02,0,,,Baño,Sin venta
+V109,2026-11-09,3.0,,95.5,Baño,Mayorista
+V109,2026-11-16,0,,,Baño,Sin venta
+V111,2026-08-10,6.0,,32.0,Cocina,Mayorista
+V111,2026-08-17,0,,,Cocina,Sin venta
+V111,2026-08-24,0,,,Cocina,Sin venta
+V111,2026-08-31,0,,,Cocina,Sin venta
+V111,2026-09-07,0,,,Cocina,Sin venta
+V111,2026-09-14,0,,,Cocina,Sin venta
+V111,2026-09-21,0,,,Cocina,Sin venta
+V111,2026-09-28,0,,,Cocina,Sin venta
+V111,2026-10-05,0,,,Cocina,Sin venta
+V111,2026-10-12,0,,,Cocina,Sin venta
+V111,2026-10-19,0,,,Cocina,Sin venta
+V111,2026-10-26,0,,,Cocina,Sin venta
+V111,2026-11-02,0,,,Cocina,Sin venta
+V111,2026-11-09,0,,,Cocina,Sin venta
+V111,2026-11-16,0,,,Cocina,Sin venta
+V113,2026-08-10,0,,,Cocina,Sin venta
+V113,2026-08-17,0,,,Cocina,Sin venta
+V113,2026-08-24,3.0,,46.0,Cocina,Mayorista
+V113,2026-08-31,0,,,Cocina,Sin venta
+V113,2026-09-07,0,,,Cocina,Sin venta
+V113,2026-09-14,0,,,Cocina,Sin venta
+V113,2026-09-21,0,,,Cocina,Sin venta
+V113,2026-09-28,0,,,Cocina,Sin venta
+V113,2026-10-05,0,,,Cocina,Sin venta
+V113,2026-10-12,0,,,Cocina,Sin venta
+V113,2026-10-19,0,,,Cocina,Sin venta
+V113,2026-10-26,0,,,Cocina,Sin venta
+V113,2026-11-02,0,,,Cocina,Sin venta
+V113,2026-11-09,0,,,Cocina,Sin venta
+V113,2026-11-16,0,,,Cocina,Sin venta
+V117,2026-08-10,0,,,Cocina,Sin venta
+V117,2026-08-17,0,,,Cocina,Sin venta
+V117,2026-08-24,0,,,Cocina,Sin venta
+V117,2026-08-31,0,,,Cocina,Sin venta
+V117,2026-09-07,0,,,Cocina,Sin venta
+V117,2026-09-14,0,,,Cocina,Sin venta
+V117,2026-09-21,0,,,Cocina,Sin venta
+V117,2026-09-28,8.0,,25.0,Cocina,Mayorista
+V117,2026-10-05,0,,,Cocina,Sin venta
+V117,2026-10-12,0,,,Cocina,Sin venta
+V117,2026-10-19,0,,,Cocina,Sin venta
+V117,2026-10-26,0,,,Cocina,Sin venta
+V117,2026-11-02,0,,,Cocina,Sin venta
+V117,2026-11-09,0,,,Cocina,Sin venta
+V117,2026-11-16,0,,,Cocina,Sin venta
+V119,2026-08-10,0,,,Hogar y decoración,Sin venta
+V119,2026-08-17,0,,,Hogar y decoración,Sin venta
+V119,2026-08-24,0,,,Hogar y decoración,Sin venta
+V119,2026-08-31,0,,,Hogar y decoración,Sin venta
+V119,2026-09-07,0,,,Hogar y decoración,Sin venta
+V119,2026-09-14,0,,,Hogar y decoración,Sin venta
+V119,2026-09-21,0,,,Hogar y decoración,Sin venta
+V119,2026-09-28,0,,,Hogar y decoración,Sin venta
+V119,2026-10-05,0,,,Hogar y decoración,Sin venta
+V119,2026-10-12,0,,,Hogar y decoración,Sin venta
+V119,2026-10-19,0,,,Hogar y decoración,Sin venta
+V119,2026-10-26,0,,,Hogar y decoración,Sin venta
+V119,2026-11-02,0,,,Hogar y decoración,Sin venta
+V119,2026-11-09,6.0,,38.0,Hogar y decoración,Mayorista
+V119,2026-11-16,0,,,Hogar y decoración,Sin venta
+V121,2026-08-10,0,,,Hogar y decoración,Sin venta
+V121,2026-08-17,0,,,Hogar y decoración,Sin venta
+V121,2026-08-24,0,,,Hogar y decoración,Sin venta
+V121,2026-08-31,1.0,,150.0,Hogar y decoración,Mayorista
+V121,2026-09-07,0,,,Hogar y decoración,Sin venta
+V121,2026-09-14,0,,,Hogar y decoración,Sin venta
+V121,2026-09-21,0,,,Hogar y decoración,Sin venta
+V121,2026-09-28,0,,,Hogar y decoración,Sin venta
+V121,2026-10-05,0,,,Hogar y decoración,Sin venta
+V121,2026-10-12,0,,,Hogar y decoración,Sin venta
+V121,2026-10-19,0,,,Hogar y decoración,Sin venta
+V121,2026-10-26,0,,,Hogar y decoración,Sin venta
+V121,2026-11-02,0,,,Hogar y decoración,Sin venta
+V121,2026-11-09,0,,,Hogar y decoración,Sin venta
+V121,2026-11-16,0,,,Hogar y decoración,Sin venta
+V124,2026-08-10,3.0,,58.0,Lavandería y limpieza,Mayorista
+V124,2026-08-17,0,,,Lavandería y limpieza,Sin venta
+V124,2026-08-24,0,,,Lavandería y limpieza,Sin venta
+V124,2026-08-31,0,,,Lavandería y limpieza,Sin venta
+V124,2026-09-07,0,,,Lavandería y limpieza,Sin venta
+V124,2026-09-14,0,,,Lavandería y limpieza,Sin venta
+V124,2026-09-21,0,,,Lavandería y limpieza,Sin venta
+V124,2026-09-28,0,,,Lavandería y limpieza,Sin venta
+V124,2026-10-05,0,,,Lavandería y limpieza,Sin venta
+V124,2026-10-12,0,,,Lavandería y limpieza,Sin venta
+V124,2026-10-19,0,,,Lavandería y limpieza,Sin venta
+V124,2026-10-26,0,,,Lavandería y limpieza,Sin venta
+V124,2026-11-02,0,,,Lavandería y limpieza,Sin venta
+V124,2026-11-09,0,,,Lavandería y limpieza,Sin venta
+V124,2026-11-16,0,,,Lavandería y limpieza,Sin venta
+V128,2026-08-10,0,,,Termos y tomatodos,Sin venta
+V128,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V128,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V128,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V128,2026-09-07,6.0,,52.0,Termos y tomatodos,Mayorista
+V128,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V128,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V128,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V128,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V128,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V128,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V128,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V128,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V128,2026-11-09,0,,,Termos y tomatodos,Sin venta
+V128,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V132,2026-08-10,0,,,Cocina,Sin venta
+V132,2026-08-17,3.0,,35.0,Cocina,Mayorista
+V132,2026-08-24,0,,,Cocina,Sin venta
+V132,2026-08-31,0,,,Cocina,Sin venta
+V132,2026-09-07,0,,,Cocina,Sin venta
+V132,2026-09-14,0,,,Cocina,Sin venta
+V132,2026-09-21,0,,,Cocina,Sin venta
+V132,2026-09-28,0,,,Cocina,Sin venta
+V132,2026-10-05,0,,,Cocina,Sin venta
+V132,2026-10-12,0,,,Cocina,Sin venta
+V132,2026-10-19,0,,,Cocina,Sin venta
+V132,2026-10-26,0,,,Cocina,Sin venta
+V132,2026-11-02,0,,,Cocina,Sin venta
+V132,2026-11-09,0,,,Cocina,Sin venta
+V132,2026-11-16,0,,,Cocina,Sin venta
+V133,2026-08-10,0,,,Termos y tomatodos,Sin venta
+V133,2026-08-17,3.0,,54.0,Termos y tomatodos,Mayorista
+V133,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V133,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V133,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V133,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V133,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V133,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V133,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V133,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V133,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V133,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V133,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V133,2026-11-09,0,,,Termos y tomatodos,Sin venta
+V133,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V135,2026-08-10,0,,,Cocina,Sin venta
+V135,2026-08-17,3.0,,27.0,Cocina,Mayorista
+V135,2026-08-24,0,,,Cocina,Sin venta
+V135,2026-08-31,0,,,Cocina,Sin venta
+V135,2026-09-07,5.0,,27.0,Cocina,Mayorista
+V135,2026-09-14,0,,,Cocina,Sin venta
+V135,2026-09-21,0,,,Cocina,Sin venta
+V135,2026-09-28,0,,,Cocina,Sin venta
+V135,2026-10-05,0,,,Cocina,Sin venta
+V135,2026-10-12,0,,,Cocina,Sin venta
+V135,2026-10-19,0,,,Cocina,Sin venta
+V135,2026-10-26,0,,,Cocina,Sin venta
+V135,2026-11-02,0,,,Cocina,Sin venta
+V135,2026-11-09,0,,,Cocina,Sin venta
+V135,2026-11-16,0,,,Cocina,Sin venta
+V139,2026-08-10,4.0,,29.0,Termos y tomatodos,Mayorista
+V139,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V139,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V139,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V139,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V139,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V139,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V139,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V139,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V139,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V139,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V139,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V139,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V139,2026-11-09,0,,,Termos y tomatodos,Sin venta
+V139,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V140,2026-08-10,0,,,Termos y tomatodos,Sin venta
+V140,2026-08-17,0,,,Termos y tomatodos,Sin venta
+V140,2026-08-24,0,,,Termos y tomatodos,Sin venta
+V140,2026-08-31,0,,,Termos y tomatodos,Sin venta
+V140,2026-09-07,0,,,Termos y tomatodos,Sin venta
+V140,2026-09-14,0,,,Termos y tomatodos,Sin venta
+V140,2026-09-21,0,,,Termos y tomatodos,Sin venta
+V140,2026-09-28,0,,,Termos y tomatodos,Sin venta
+V140,2026-10-05,0,,,Termos y tomatodos,Sin venta
+V140,2026-10-12,0,,,Termos y tomatodos,Sin venta
+V140,2026-10-19,0,,,Termos y tomatodos,Sin venta
+V140,2026-10-26,0,,,Termos y tomatodos,Sin venta
+V140,2026-11-02,0,,,Termos y tomatodos,Sin venta
+V140,2026-11-09,3.0,,25.0,Termos y tomatodos,Mayorista
+V140,2026-11-16,0,,,Termos y tomatodos,Sin venta
+V141,2026-08-10,0,,,Hogar y decoración,Sin venta
+V141,2026-08-17,0,,,Hogar y decoración,Sin venta
+V141,2026-08-24,0,,,Hogar y decoración,Sin venta
+V141,2026-08-31,0,,,Hogar y decoración,Sin venta
+V141,2026-09-07,6.0,,31.0,Hogar y decoración,Mayorista
+V141,2026-09-14,0,,,Hogar y decoración,Sin venta
+V141,2026-09-21,0,,,Hogar y decoración,Sin venta
+V141,2026-09-28,0,,,Hogar y decoración,Sin venta
+V141,2026-10-05,0,,,Hogar y decoración,Sin venta
+V141,2026-10-12,0,,,Hogar y decoración,Sin venta
+V141,2026-10-19,0,,,Hogar y decoración,Sin venta
+V141,2026-10-26,0,,,Hogar y decoración,Sin venta
+V141,2026-11-02,0,,,Hogar y decoración,Sin venta
+V141,2026-11-09,0,,,Hogar y decoración,Sin venta
+V141,2026-11-16,0,,,Hogar y decoración,Sin venta
+VEN-01,2026-08-10,0,,,Ventiladores,Sin venta
+VEN-01,2026-08-17,0,,,Ventiladores,Sin venta
+VEN-01,2026-08-24,0,,,Ventiladores,Sin venta
+VEN-01,2026-08-31,0,,,Ventiladores,Sin venta
+VEN-01,2026-09-07,0,,,Ventiladores,Sin venta
+VEN-01,2026-09-14,3.0,,65.0,Ventiladores,Minorista
+VEN-01,2026-09-21,0,,,Ventiladores,Sin venta
+VEN-01,2026-09-28,0,,,Ventiladores,Sin venta
+VEN-01,2026-10-05,0,,,Ventiladores,Sin venta
+VEN-01,2026-10-12,0,,,Ventiladores,Sin venta
+VEN-01,2026-10-19,0,,,Ventiladores,Sin venta
+VEN-01,2026-10-26,0,,,Ventiladores,Sin venta
+VEN-01,2026-11-02,0,,,Ventiladores,Sin venta
+VEN-01,2026-11-09,0,,,Ventiladores,Sin venta
+VEN-01,2026-11-16,2.0,,65.0,Ventiladores,Minorista
+VEN-03,2026-08-10,0,,,Ventiladores,Sin venta
+VEN-03,2026-08-17,0,,,Ventiladores,Sin venta
+VEN-03,2026-08-24,0,,,Ventiladores,Sin venta
+VEN-03,2026-08-31,0,,,Ventiladores,Sin venta
+VEN-03,2026-09-07,0,,,Ventiladores,Sin venta
+VEN-03,2026-09-14,0,,,Ventiladores,Sin venta
+VEN-03,2026-09-21,12.0,,52.0,Ventiladores,Minorista
+VEN-03,2026-09-28,0,,,Ventiladores,Sin venta
+VEN-03,2026-10-05,0,,,Ventiladores,Sin venta
+VEN-03,2026-10-12,0,,,Ventiladores,Sin venta
+VEN-03,2026-10-19,0,,,Ventiladores,Sin venta
+VEN-03,2026-10-26,0,,,Ventiladores,Sin venta
+VEN-03,2026-11-02,0,,,Ventiladores,Sin venta
+VEN-03,2026-11-09,0,,,Ventiladores,Sin venta
+VEN-03,2026-11-16,0,,,Ventiladores,Sin venta
+VEN-05,2026-08-10,0,,,Ventiladores,Sin venta
+VEN-05,2026-08-17,0,,,Ventiladores,Sin venta
+VEN-05,2026-08-24,0,,,Ventiladores,Sin venta
+VEN-05,2026-08-31,0,,,Ventiladores,Sin venta
+VEN-05,2026-09-07,0,,,Ventiladores,Sin venta
+VEN-05,2026-09-14,0,,,Ventiladores,Sin venta
+VEN-05,2026-09-21,12.0,,24.5,Ventiladores,Minorista
+VEN-05,2026-09-28,0,,,Ventiladores,Sin venta
+VEN-05,2026-10-05,0,,,Ventiladores,Sin venta
+VEN-05,2026-10-12,0,,,Ventiladores,Sin venta
+VEN-05,2026-10-19,0,,,Ventiladores,Sin venta
+VEN-05,2026-10-26,0,,,Ventiladores,Sin venta
+VEN-05,2026-11-02,0,,,Ventiladores,Sin venta
+VEN-05,2026-11-09,0,,,Ventiladores,Sin venta
+VEN-05,2026-11-16,0,,,Ventiladores,Sin venta
+ZAP-01,2026-08-10,3.0,,110.0,Zapateros,Minorista
+ZAP-01,2026-08-17,4.0,,110.0,Zapateros,Minorista
+ZAP-01,2026-08-24,21.0,,79.52,Zapateros,Mayorista/Minorista
+ZAP-01,2026-08-31,21.0,,92.48,Zapateros,Mayorista/Minorista
+ZAP-01,2026-09-07,9.0,,110.0,Zapateros,Minorista
+ZAP-01,2026-09-14,0,,,Zapateros,Sin venta
+ZAP-01,2026-09-21,1.0,,110.0,Zapateros,Minorista
+ZAP-01,2026-09-28,10.0,,94.0,Zapateros,Mayorista/Minorista
+ZAP-01,2026-10-05,4.0,,110.0,Zapateros,Minorista
+ZAP-01,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-01,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-01,2026-10-26,6.0,,92.0,Zapateros,Mayorista
+ZAP-01,2026-11-02,6.0,,92.0,Zapateros,Mayorista
+ZAP-01,2026-11-09,2.0,,110.0,Zapateros,Minorista
+ZAP-01,2026-11-16,0,,,Zapateros,Sin venta
+ZAP-02,2026-08-10,0,,,Zapateros,Sin venta
+ZAP-02,2026-08-17,4.0,,167.5,Zapateros,Minorista
+ZAP-02,2026-08-24,1.0,,170.0,Zapateros,Minorista
+ZAP-02,2026-08-31,4.0,,170.0,Zapateros,Minorista
+ZAP-02,2026-09-07,3.0,,170.0,Zapateros,Minorista
+ZAP-02,2026-09-14,0,,,Zapateros,Sin venta
+ZAP-02,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-02,2026-09-28,0,,,Zapateros,Sin venta
+ZAP-02,2026-10-05,0,,,Zapateros,Sin venta
+ZAP-02,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-02,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-02,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-02,2026-11-02,0,,,Zapateros,Sin venta
+ZAP-02,2026-11-09,0,,,Zapateros,Sin venta
+ZAP-02,2026-11-16,0,,,Zapateros,Sin venta
+ZAP-03,2026-08-10,0,,,Zapateros,Sin venta
+ZAP-03,2026-08-17,0,,,Zapateros,Sin venta
+ZAP-03,2026-08-24,0,,,Zapateros,Sin venta
+ZAP-03,2026-08-31,0,,,Zapateros,Sin venta
+ZAP-03,2026-09-07,6.0,,91.67,Zapateros,Minorista
+ZAP-03,2026-09-14,2.0,,90.0,Zapateros,Minorista
+ZAP-03,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-03,2026-09-28,11.0,,94.55,Zapateros,Minorista
+ZAP-03,2026-10-05,7.0,,88.57,Zapateros,Minorista
+ZAP-03,2026-10-12,8.0,,90.0,Zapateros,Minorista
+ZAP-03,2026-10-19,3.0,,90.0,Zapateros,Minorista
+ZAP-03,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-03,2026-11-02,0,,,Zapateros,Sin venta
+ZAP-03,2026-11-09,0,,,Zapateros,Sin venta
+ZAP-03,2026-11-16,0,,,Zapateros,Sin venta
+ZAP-04,2026-08-10,0,,,Zapateros,Sin venta
+ZAP-04,2026-08-17,0,,,Zapateros,Sin venta
+ZAP-04,2026-08-24,0,,,Zapateros,Sin venta
+ZAP-04,2026-08-31,0,,,Zapateros,Sin venta
+ZAP-04,2026-09-07,0,,,Zapateros,Sin venta
+ZAP-04,2026-09-14,0,,,Zapateros,Sin venta
+ZAP-04,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-04,2026-09-28,0,,,Zapateros,Sin venta
+ZAP-04,2026-10-05,0,,,Zapateros,Sin venta
+ZAP-04,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-04,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-04,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-04,2026-11-02,2.0,,160.0,Zapateros,Minorista
+ZAP-04,2026-11-09,2.0,,160.0,Zapateros,Minorista
+ZAP-04,2026-11-16,0,,,Zapateros,Sin venta
+ZAP-05,2026-08-10,0,,,Zapateros,Sin venta
+ZAP-05,2026-08-17,1.0,,160.0,Zapateros,Mayorista
+ZAP-05,2026-08-24,0,,,Zapateros,Sin venta
+ZAP-05,2026-08-31,0,,,Zapateros,Sin venta
+ZAP-05,2026-09-07,39.0,,150.51,Zapateros,Mayorista/Minorista
+ZAP-05,2026-09-14,5.0,,180.0,Zapateros,Minorista
+ZAP-05,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-05,2026-09-28,0,,,Zapateros,Sin venta
+ZAP-05,2026-10-05,0,,,Zapateros,Sin venta
+ZAP-05,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-05,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-05,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-05,2026-11-02,0,,,Zapateros,Sin venta
+ZAP-05,2026-11-09,0,,,Zapateros,Sin venta
+ZAP-05,2026-11-16,4.0,,143.25,Zapateros,Mayorista/Minorista
+ZAP-06,2026-08-10,8.0,,65.5,Zapateros,Mayorista/Minorista
+ZAP-06,2026-08-17,4.0,,80.0,Zapateros,Minorista
+ZAP-06,2026-08-24,27.0,,64.0,Zapateros,Mayorista/Minorista
+ZAP-06,2026-08-31,2.0,,80.0,Zapateros,Minorista
+ZAP-06,2026-09-07,8.0,,68.75,Zapateros,Mayorista/Minorista
+ZAP-06,2026-09-14,0,,,Zapateros,Sin venta
+ZAP-06,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-06,2026-09-28,1.0,,80.0,Zapateros,Minorista
+ZAP-06,2026-10-05,1.0,,80.0,Zapateros,Minorista
+ZAP-06,2026-10-12,3.0,,70.0,Zapateros,Minorista
+ZAP-06,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-06,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-06,2026-11-02,1.0,,130.0,Zapateros,Minorista
+ZAP-06,2026-11-09,4.0,,95.0,Zapateros,Minorista
+ZAP-06,2026-11-16,0,,,Zapateros,Sin venta
+ZAP-07,2026-08-10,0,,,Zapateros,Sin venta
+ZAP-07,2026-08-17,1.0,,120.0,Zapateros,Minorista
+ZAP-07,2026-08-24,0,,,Zapateros,Sin venta
+ZAP-07,2026-08-31,0,,,Zapateros,Sin venta
+ZAP-07,2026-09-07,0,,,Zapateros,Sin venta
+ZAP-07,2026-09-14,0,,,Zapateros,Sin venta
+ZAP-07,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-07,2026-09-28,0,,,Zapateros,Sin venta
+ZAP-07,2026-10-05,0,,,Zapateros,Sin venta
+ZAP-07,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-07,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-07,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-07,2026-11-02,4.0,,84.0,Zapateros,Mayorista
+ZAP-07,2026-11-09,1.0,,130.0,Zapateros,Minorista
+ZAP-07,2026-11-16,12.0,,109.5,Zapateros,Mayorista/Minorista
+ZAP-08,2026-08-10,1.0,,65.0,Zapateros,Minorista
+ZAP-08,2026-08-17,0,,,Zapateros,Sin venta
+ZAP-08,2026-08-24,0,,,Zapateros,Sin venta
+ZAP-08,2026-08-31,0,,,Zapateros,Sin venta
+ZAP-08,2026-09-07,0,,,Zapateros,Sin venta
+ZAP-08,2026-09-14,0,,,Zapateros,Sin venta
+ZAP-08,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-08,2026-09-28,0,,,Zapateros,Sin venta
+ZAP-08,2026-10-05,1.0,,70.0,Zapateros,Minorista
+ZAP-08,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-08,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-08,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-08,2026-11-02,0,,,Zapateros,Sin venta
+ZAP-08,2026-11-09,0,,,Zapateros,Sin venta
+ZAP-08,2026-11-16,0,,,Zapateros,Sin venta
+ZAP-09,2026-08-10,0,,,Zapateros,Sin venta
+ZAP-09,2026-08-17,5.0,,70.0,Zapateros,Minorista
+ZAP-09,2026-08-24,14.0,,71.07,Zapateros,Minorista
+ZAP-09,2026-08-31,17.0,,71.18,Zapateros,Minorista
+ZAP-09,2026-09-07,3.0,,65.0,Zapateros,Minorista
+ZAP-09,2026-09-14,1.0,,70.0,Zapateros,Minorista
+ZAP-09,2026-09-21,1.0,,70.0,Zapateros,Minorista
+ZAP-09,2026-09-28,11.0,,66.36,Zapateros,Minorista
+ZAP-09,2026-10-05,5.0,,70.0,Zapateros,Minorista
+ZAP-09,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-09,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-09,2026-10-26,4.0,,75.0,Zapateros,Minorista
+ZAP-09,2026-11-02,0,,,Zapateros,Sin venta
+ZAP-09,2026-11-09,1.0,,65.0,Zapateros,Minorista
+ZAP-09,2026-11-16,0,,,Zapateros,Sin venta
+ZAP-10,2026-08-10,26.0,,102.31,Zapateros,Mayorista/Minorista
+ZAP-10,2026-08-17,16.0,,103.12,Zapateros,Minorista
+ZAP-10,2026-08-24,12.0,,77.58,Zapateros,Mayorista/Minorista
+ZAP-10,2026-08-31,12.0,,87.08,Zapateros,Minorista
+ZAP-10,2026-09-07,7.0,,78.0,Zapateros,Mayorista/Minorista
+ZAP-10,2026-09-14,16.0,,81.25,Zapateros,Minorista
+ZAP-10,2026-09-21,1.0,,90.0,Zapateros,Minorista
+ZAP-10,2026-09-28,24.0,,71.54,Zapateros,Mayorista/Minorista
+ZAP-10,2026-10-05,14.0,,78.21,Zapateros,Minorista
+ZAP-10,2026-10-12,6.0,,90.0,Zapateros,Minorista
+ZAP-10,2026-10-19,14.0,,84.29,Zapateros,Minorista
+ZAP-10,2026-10-26,2.0,,80.0,Zapateros,Minorista
+ZAP-10,2026-11-02,16.0,,99.19,Zapateros,Mayorista/Minorista
+ZAP-10,2026-11-09,7.0,,93.57,Zapateros,Minorista
+ZAP-10,2026-11-16,7.0,,102.86,Zapateros,Minorista
+ZAP-11,2026-08-10,0,,,Zapateros,Sin venta
+ZAP-11,2026-08-17,0,,,Zapateros,Sin venta
+ZAP-11,2026-08-24,0,,,Zapateros,Sin venta
+ZAP-11,2026-08-31,0,,,Zapateros,Sin venta
+ZAP-11,2026-09-07,1.0,,100.0,Zapateros,Minorista
+ZAP-11,2026-09-14,0,,,Zapateros,Sin venta
+ZAP-11,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-11,2026-09-28,0,,,Zapateros,Sin venta
+ZAP-11,2026-10-05,0,,,Zapateros,Sin venta
+ZAP-11,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-11,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-11,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-11,2026-11-02,17.0,,108.94,Zapateros,Mayorista/Minorista
+ZAP-11,2026-11-09,8.0,,123.75,Zapateros,Minorista
+ZAP-11,2026-11-16,0,,,Zapateros,Sin venta
+ZAP-12,2026-08-10,2.0,,80.0,Zapateros,Minorista
+ZAP-12,2026-08-17,4.0,,80.0,Zapateros,Minorista
+ZAP-12,2026-08-24,0,,,Zapateros,Sin venta
+ZAP-12,2026-08-31,6.0,,58.0,Zapateros,Mayorista
+ZAP-12,2026-09-07,1.0,,80.0,Zapateros,Minorista
+ZAP-12,2026-09-14,0,,,Zapateros,Sin venta
+ZAP-12,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-12,2026-09-28,10.0,,57.4,Zapateros,Mayorista/Minorista
+ZAP-12,2026-10-05,0,,,Zapateros,Sin venta
+ZAP-12,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-12,2026-10-19,4.0,,63.75,Zapateros,Minorista
+ZAP-12,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-12,2026-11-02,0,,,Zapateros,Sin venta
+ZAP-12,2026-11-09,0,,,Zapateros,Sin venta
+ZAP-12,2026-11-16,0,,,Zapateros,Sin venta
+ZAP-13,2026-08-10,3.0,,163.33,Zapateros,Minorista
+ZAP-13,2026-08-17,1.0,,170.0,Zapateros,Minorista
+ZAP-13,2026-08-24,4.0,,160.0,Zapateros,Minorista
+ZAP-13,2026-08-31,6.0,,146.0,Zapateros,Mayorista
+ZAP-13,2026-09-07,0,,,Zapateros,Sin venta
+ZAP-13,2026-09-14,2.0,,175.0,Zapateros,Minorista
+ZAP-13,2026-09-21,0,,,Zapateros,Sin venta
+ZAP-13,2026-09-28,11.0,,146.36,Zapateros,Mayorista/Minorista
+ZAP-13,2026-10-05,0,,,Zapateros,Sin venta
+ZAP-13,2026-10-12,0,,,Zapateros,Sin venta
+ZAP-13,2026-10-19,0,,,Zapateros,Sin venta
+ZAP-13,2026-10-26,0,,,Zapateros,Sin venta
+ZAP-13,2026-11-02,0,,,Zapateros,Sin venta
+ZAP-13,2026-11-09,0,,,Zapateros,Sin venta
+ZAP-13,2026-11-16,0,,,Zapateros,Sin venta

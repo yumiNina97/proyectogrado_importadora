@@ -1,0 +1,15 @@
+SIPD - Sistema Integrado de Predicción de Demanda (LEANOVA Import)
+====================================================================
+Empieza por README.md. Los manuales están en la carpeta docs/:
+
+  docs/manual_instalacion.md   Instalación en Windows y macOS, carga de datos, n8n y correo
+  docs/manual_usuario.md       Uso diario: ventas en Odoo, predicciones, alertas y panel SIPD
+  docs/manual_tecnico.md       Arquitectura, módulo de Odoo, flujos, modelo de IA, API, datos y pruebas
+
+Puesta en marcha rápida (macOS):
+  cp .env.example .env   (completar las claves)
+  ./sipd.sh iniciar && ./sipd.sh cargar-reales && ./sipd.sh entrenar-reales && ./sipd.sh configurar-n8n
+
+Todo lo que tiene "PRUEBA" en el nombre son datos simulados para montar y probar el sistema.
+Las ventas reales están en datos/ventas_reales_unificadas.csv (clientes con código) y la base de
+Odoo con esos datos se llama leanova_real.

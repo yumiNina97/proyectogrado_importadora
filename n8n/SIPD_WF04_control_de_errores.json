@@ -1,0 +1,95 @@
+{
+  "name": "SIPD – WF-04 Control de errores",
+  "nodes": [
+    {
+      "id": "fcdc0473-a1e5-4cd6-848b-fd51c016ddcc",
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "73b2676e-5fc6-4f1a-a1d8-c6f06e1442ed",
+      "name": "WF-04 Odoo: registrar error",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/sipd.ejecucion/registrar",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ flujo: 'WF-04 Error en ' + $json.workflow.name, estado: 'error', fin: new Date().toISOString(), registros: 0, mensaje: ($json.execution.error && $json.execution.error.message || 'Error') + ' (nodo: ' + ($json.execution.lastNodeExecuted || '?') + ')' }) }}",
+        "options": {}
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "a2638f42-4d5f-4246-83a5-21b15621668a",
+      "name": "WF-04 Avisar al administrador",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "fromEmail": "={{ $env.SIPD_EMAIL_ORIGEN }}",
+        "toEmail": "={{ $env.SIPD_EMAIL_DESTINO }}",
+        "subject": "=SIPD: error en {{ $('Error Trigger').first().json.workflow.name }}",
+        "emailFormat": "html",
+        "html": "=<p>Falló el flujo <b>{{ $('Error Trigger').first().json.workflow.name }}</b> en el nodo <b>{{ $('Error Trigger').first().json.execution.lastNodeExecuted }}</b>.</p><p>{{ $('Error Trigger').first().json.execution.error.message }}</p><p>Detalle: {{ $('Error Trigger').first().json.execution.url }}</p>",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "WF-04 Odoo: registrar error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-04 Odoo: registrar error": {
+      "main": [
+        [
+          {
+            "node": "WF-04 Avisar al administrador",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

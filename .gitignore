@@ -1,0 +1,21 @@
+# Claves y entornos locales
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.anterior
+
+# Modelos entrenados (se generan con ./sipd.sh entrenar-reales)
+ia-service/models/*.joblib
+
+# Archivos originales con nombres de clientes: no se publican
+datos/LEANOVA_Ventas_2026.xlsx
+datos/LEANOVA_ventas_por_unidad.xlsx
+datos/ventas_2026_notas.csv
+datos/ventas_2026_notas_REALES.csv
+datos/plantilla_ventas_reales.xlsx
+
+# Dataset exportado de Odoo para reentrenar (se regenera)
+ia-service/datos/dataset.csv

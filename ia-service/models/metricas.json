@@ -1,0 +1,101 @@
+{
+  "version": "20261130-0416",
+  "algoritmo": "Random Forest por categoria (repartido por participacion)",
+  "nivel": "categoria",
+  "corte": "2026-11-02",
+  "filas_entrenamiento": 656,
+  "filas_prueba": 492,
+  "productos": 164,
+  "metricas": {
+    "mae": 2.552,
+    "rmse": 5.547,
+    "mape": 116.06
+  },
+  "mejor_por_producto": "Random Forest",
+  "mejora_sobre_cero": 0.0,
+  "comparacion": {
+    "Pronostico ingenuo (semana anterior)": {
+      "mae": 2.498,
+      "rmse": 7.08,
+      "mape": 140.27
+    },
+    "Pronostico cero": {
+      "mae": 1.524,
+      "rmse": 5.413,
+      "mape": 100.0
+    },
+    "Regresion lineal (base)": {
+      "mae": 1.524,
+      "rmse": 5.413,
+      "mape": 100.0
+    },
+    "Random Forest": {
+      "mae": 1.912,
+      "rmse": 5.412,
+      "mape": 85.86
+    },
+    "XGBoost": {
+      "mae": 1.871,
+      "rmse": 5.467,
+      "mape": 92.88
+    },
+    "Media movil 4 semanas": {
+      "mae": 2.614,
+      "rmse": 6.073,
+      "mape": 100.71
+    },
+    "Croston (SBA)": {
+      "mae": 3.638,
+      "rmse": 6.659,
+      "mape": 115.96
+    }
+  },
+  "categoria": {
+    "mejor": "Random Forest",
+    "comparacion": {
+      "Pronostico ingenuo (semana anterior)": {
+        "mae": 32.63,
+        "rmse": 49.646,
+        "mape": 388.19
+      },
+      "Pronostico cero": {
+        "mae": 27.778,
+        "rmse": 45.806,
+        "mape": 100.0
+      },
+      "Regresion lineal (base)": {
+        "mae": 27.288,
+        "rmse": 45.276,
+        "mape": 98.97
+      },
+      "Random Forest": {
+        "mae": 25.82,
+        "rmse": 32.248,
+        "mape": 359.99
+      },
+      "XGBoost": {
+        "mae": 36.136,
+        "rmse": 48.933,
+        "mape": 348.62
+      },
+      "Media movil 4 semanas": {
+        "mae": 25.602,
+        "rmse": 37.259,
+        "mape": 447.38
+      },
+      "Croston (SBA)": {
+        "mae": 26.355,
+        "rmse": 32.815,
+        "mape": 468.96
+      }
+    },
+    "mejora_sobre_referencias": 0.296,
+    "repartido_por_producto": {
+      "mae": 2.552,
+      "rmse": 5.547,
+      "mape": 116.06
+    },
+    "categorias": 9
+  },
+  "advertencia": null
+}

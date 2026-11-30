@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ===== Dataset semanal ===== -->
+    <record id="view_sipd_dataset_list" model="ir.ui.view">
+        <field name="name">sipd.dataset.semanal.list</field>
+        <field name="model">sipd.dataset.semanal</field>
+        <field name="arch" type="xml">
+            <list create="false">
+                <field name="sku"/>
+                <field name="product_id"/>
+                <field name="semana_inicio"/>
+                <field name="unidades_vendidas" sum="Total"/>
+                <field name="precio_prom"/>
+                <field name="stock_cierre"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_sipd_dataset_graph" model="ir.ui.view">
+        <field name="name">sipd.dataset.semanal.graph</field>
+        <field name="model">sipd.dataset.semanal</field>
+        <field name="arch" type="xml">
+            <graph string="Ventas semanales" type="line">
+                <field name="semana_inicio" interval="week"/>
+                <field name="unidades_vendidas" type="measure"/>
+            </graph>
+        </field>
+    </record>
+    <record id="view_sipd_dataset_pivot" model="ir.ui.view">
+        <field name="name">sipd.dataset.semanal.pivot</field>
+        <field name="model">sipd.dataset.semanal</field>
+        <field name="arch" type="xml">
+            <pivot string="Ventas semanales">
+                <field name="product_id" type="row"/>
+                <field name="semana_inicio" interval="month" type="col"/>
+                <field name="unidades_vendidas" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="view_sipd_dataset_search" model="ir.ui.view">
+        <field name="name">sipd.dataset.semanal.search</field>
+        <field name="model">sipd.dataset.semanal</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <field name="sku"/>
+                <filter name="g_producto" string="Producto" context="{'group_by': 'product_id'}"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_sipd_dataset" model="ir.actions.act_window">
+        <field name="name">Dataset semanal</field>
+        <field name="res_model">sipd.dataset.semanal</field>
+        <field name="view_mode">graph,list,pivot</field>
+    </record>
+
+    <!-- ===== Modelos ===== -->
+    <record id="view_sipd_modelo_list" model="ir.ui.view">
+        <field name="name">sipd.modelo.list</field>
+        <field name="model">sipd.modelo</field>
+        <field name="arch" type="xml">
+            <list create="false">
+                <field name="name"/>
+                <field name="algoritmo"/>
+                <field name="mae"/>
+                <field name="rmse"/>
+                <field name="mape"/>
+                <field name="vigente"/>
+                <field name="fecha"/>
+            </list>
+        </field>
+    </record>
+    <record id="action_sipd_modelo" model="ir.actions.act_window">
+        <field name="name">Modelos entrenados</field>
+        <field name="res_model">sipd.modelo</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- ===== Predicciones ===== -->
+    <record id="view_sipd_prediccion_list" model="ir.ui.view">
+        <field name="name">sipd.prediccion.list</field>
+        <field name="model">sipd.prediccion</field>
+        <field name="arch" type="xml">
+            <list create="false" default_order="cantidad_sugerida desc">
+                <field name="fecha"/>
+                <field name="sku"/>
+                <field name="product_id"/>
+                <field name="categ_id" optional="hide"/>
+                <field name="stock_actual"/>
+                <field name="demanda_semanal"/>
+                <field name="demanda_horizonte"/>
+                <field name="rotacion"/>
+                <field name="cantidad_sugerida"/>
+                <field name="alerta"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_sipd_prediccion_form" model="ir.ui.view">
+        <field name="name">sipd.prediccion.form</field>
+        <field name="model">sipd.prediccion</field>
+        <field name="arch" type="xml">
+            <form create="false">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="product_id"/>
+                            <field name="sku"/>
+                            <field name="categ_id"/>
+                            <field name="fecha"/>
+                            <field name="semana_objetivo"/>
+                            <field name="modelo_id"/>
+                        </group>
+                        <group>
+                            <field name="stock_actual"/>
+                            <field name="demanda_semanal"/>
+                            <field name="demanda_horizonte"/>
+                            <field name="rotacion"/>
+                            <field name="cantidad_sugerida"/>
+                            <field name="alerta"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="view_sipd_prediccion_graph" model="ir.ui.view">
+        <field name="name">sipd.prediccion.graph</field>
+        <field name="model">sipd.prediccion</field>
+        <field name="arch" type="xml">
+            <graph string="Productos por rotación" type="bar">
+                <field name="rotacion"/>
+            </graph>
+        </field>
+    </record>
+    <record id="view_sipd_prediccion_pivot" model="ir.ui.view">
+        <field name="name">sipd.prediccion.pivot</field>
+        <field name="model">sipd.prediccion</field>
+        <field name="arch" type="xml">
+            <pivot string="Predicciones">
+                <field name="categ_id" type="row"/>
+                <field name="rotacion" type="col"/>
+                <field name="demanda_horizonte" type="measure"/>
+                <field name="cantidad_sugerida" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="view_sipd_prediccion_search" model="ir.ui.view">
+        <field name="name">sipd.prediccion.search</field>
+        <field name="model">sipd.prediccion</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <field name="sku"/>
+                <filter name="con_sugerencia" string="Con compra sugerida" domain="[('cantidad_sugerida', '&gt;', 0)]"/>
+                <filter name="g_rotacion" string="Rotación" context="{'group_by': 'rotacion'}"/>
+                <filter name="g_fecha" string="Fecha" context="{'group_by': 'fecha'}"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_sipd_panel" model="ir.actions.act_window">
+        <field name="name">Panel de control</field>
+        <field name="res_model">sipd.prediccion</field>
+        <field name="view_mode">graph,pivot,list,form</field>
+    </record>
+    <record id="action_sipd_prediccion" model="ir.actions.act_window">
+        <field name="name">Predicciones</field>
+        <field name="res_model">sipd.prediccion</field>
+        <field name="view_mode">list,form,graph,pivot</field>
+        <field name="context">{'search_default_con_sugerencia': 1}</field>
+    </record>
+
+    <!-- ===== Alertas ===== -->
+    <record id="view_sipd_alerta_list" model="ir.ui.view">
+        <field name="name">sipd.alerta.list</field>
+        <field name="model">sipd.alerta</field>
+        <field name="arch" type="xml">
+            <list create="false" decoration-danger="tipo == 'QUIEBRE_INMINENTE'" decoration-warning="tipo == 'SOBRESTOCK'" decoration-muted="estado == 'revisada'">
+                <field name="create_date" string="Fecha"/>
+                <field name="tipo"/>
+                <field name="severidad"/>
+                <field name="sku"/>
+                <field name="product_id"/>
+                <field name="stock_actual"/>
+                <field name="demanda_horizonte"/>
+                <field name="cantidad_sugerida"/>
+                <field name="estado"/>
+                <button name="action_marcar_revisada" type="object" string="Marcar revisada" icon="fa-check" invisible="estado == 'revisada'"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_sipd_alerta_form" model="ir.ui.view">
+        <field name="name">sipd.alerta.form</field>
+        <field name="model">sipd.alerta</field>
+        <field name="arch" type="xml">
+            <form create="false">
+                <header>
+                    <button name="action_marcar_revisada" type="object" string="Marcar revisada" class="btn-primary" invisible="estado == 'revisada'"/>
+                    <field name="estado" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="tipo"/>
+                            <field name="severidad"/>
+                            <field name="product_id"/>
+                            <field name="sku"/>
+                        </group>
+                        <group>
+                            <field name="stock_actual"/>
+                            <field name="demanda_horizonte"/>
+                            <field name="cantidad_sugerida"/>
+                            <field name="prediccion_id"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="view_sipd_alerta_search" model="ir.ui.view">
+        <field name="name">sipd.alerta.search</field>
+        <field name="model">sipd.alerta</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <field name="sku"/>
+                <filter name="pendientes" string="Pendientes" domain="[('estado', '=', 'pendiente')]"/>
+                <separator/>
+                <filter name="quiebre" string="Quiebre inminente" domain="[('tipo', '=', 'QUIEBRE_INMINENTE')]"/>
+                <filter name="sobrestock" string="Sobrestock" domain="[('tipo', '=', 'SOBRESTOCK')]"/>
+                <filter name="baja" string="Baja rotación" domain="[('tipo', '=', 'BAJA_ROTACION')]"/>
+                <filter name="g_tipo" string="Tipo" context="{'group_by': 'tipo'}"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_sipd_alerta" model="ir.actions.act_window">
+        <field name="name">Alertas y recomendaciones</field>
+        <field name="res_model">sipd.alerta</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_pendientes': 1}</field>
+    </record>
+
+    <!-- ===== Ejecuciones de n8n ===== -->
+    <record id="view_sipd_ejecucion_list" model="ir.ui.view">
+        <field name="name">sipd.ejecucion.list</field>
+        <field name="model">sipd.ejecucion</field>
+        <field name="arch" type="xml">
+            <list create="false" decoration-danger="estado == 'error'">
+                <field name="flujo"/>
+                <field name="inicio"/>
+                <field name="fin"/>
+                <field name="estado"/>
+                <field name="registros"/>
+                <field name="mensaje"/>
+            </list>
+        </field>
+    </record>
+    <record id="action_sipd_ejecucion" model="ir.actions.act_window">
+        <field name="name">Ejecuciones de flujos</field>
+        <field name="res_model">sipd.ejecucion</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

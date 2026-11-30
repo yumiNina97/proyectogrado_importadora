@@ -1,0 +1,5 @@
+# Los scripts de shell deben conservar el fin de línea LF también en Windows
+*.sh text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf

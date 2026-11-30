@@ -1,0 +1,766 @@
+{
+  "name": "SIPD – Actualización semanal (WF-01 a WF-03)",
+  "nodes": [
+    {
+      "id": "dcaebd95-4215-4fd3-9435-1c41acbbc555",
+      "name": "Cada lunes 02:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "43498886-e46c-4487-979a-a6864b1e3b8d",
+      "name": "Ejecutar manualmente",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "16f602fc-d740-4188-8632-c6d3f12e4fcf",
+      "name": "Parámetros",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        100
+      ],
+      "parameters": {
+        "jsCode": "return [{ json: { desde: $env.SIPD_DESDE || '2024-01-01', inicio: new Date().toISOString() } }];"
+      }
+    },
+    {
+      "id": "3a7974d4-3152-4a44-ba85-e4bc7ccb1c96",
+      "name": "WF-01 Odoo: pedidos confirmados",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/sale.order/search_read",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ domain: [[\"state\", \"in\", [\"sale\", \"done\"]], [\"date_order\", \">=\", $('Parámetros').first().json.desde]], fields: [\"id\", \"date_order\"] }) }}",
+        "options": {}
+      },
+      "executeOnce": true,
+      "alwaysOutputData": true
+    },
+    {
+      "id": "64ded544-263c-4498-be5d-7bb67f2ebf3e",
+      "name": "WF-01 Odoo: líneas de venta",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/sale.order.line/search_read",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ domain: [[\"order_id.state\", \"in\", [\"sale\", \"done\"]], [\"order_id.date_order\", \">=\", $('Parámetros').first().json.desde], [\"product_id\", \"!=\", false]], fields: [\"order_id\", \"product_id\", \"product_uom_qty\", \"price_unit\"] }) }}",
+        "options": {}
+      },
+      "executeOnce": true,
+      "alwaysOutputData": true
+    },
+    {
+      "id": "886ae847-7933-4381-bd88-1f3941182eb6",
+      "name": "WF-01 Odoo: productos",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/product.product/search_read",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ domain: [[\"default_code\", \"!=\", false]], fields: [\"id\", \"default_code\"], context: { active_test: false } }) }}",
+        "options": {}
+      },
+      "executeOnce": true,
+      "alwaysOutputData": true
+    },
+    {
+      "id": "6d25f3c1-68fd-44f7-a429-d7d6e0423a28",
+      "name": "WF-01 Odoo: existencias",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/stock.quant/search_read",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ domain: [[\"location_id.usage\", \"=\", \"internal\"]], fields: [\"product_id\", \"quantity\"] }) }}",
+        "options": {}
+      },
+      "executeOnce": true,
+      "alwaysOutputData": true
+    },
+    {
+      "id": "a91972bc-a0ab-4823-923a-8a75b8e884ab",
+      "name": "WF-01 Agregación semanal",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        100
+      ],
+      "parameters": {
+        "jsCode": "// WF-01: agrega las líneas de venta por producto y semana (lunes) y completa las semanas sin ventas\nconst lunes = (txt) => { const x = new Date(String(txt).slice(0, 10) + 'T00:00:00Z'); x.setUTCDate(x.getUTCDate() - ((x.getUTCDay() + 6) % 7)); return x.toISOString().slice(0, 10); };\nconst pedidos = {}; for (const p of $('WF-01 Odoo: pedidos confirmados').all()) if (p.json.id) pedidos[p.json.id] = p.json.date_order;\nconst sku = {}; for (const p of $('WF-01 Odoo: productos').all()) if (p.json.id) sku[p.json.id] = p.json.default_code;\nconst stock = {}; for (const q of $('WF-01 Odoo: existencias').all()) if (q.json.product_id) { const pid = q.json.product_id[0]; stock[pid] = (stock[pid] || 0) + q.json.quantity; }\nconst agg = {};\nfor (const l of $('WF-01 Odoo: líneas de venta').all()) {\n  if (!l.json.product_id || !l.json.order_id) continue;\n  const pid = l.json.product_id[0], fecha = pedidos[l.json.order_id[0]];\n  if (!fecha || !sku[pid]) continue;\n  const s = lunes(fecha), k = pid + '|' + s;\n  const a = agg[k] || (agg[k] = { product_id: pid, semana_inicio: s, u: 0, imp: 0 });\n  a.u += l.json.product_uom_qty; a.imp += l.json.product_uom_qty * l.json.price_unit;\n}\nconst hoy = lunes(new Date().toISOString());\nconst porProducto = {};\nfor (const a of Object.values(agg)) (porProducto[a.product_id] = porProducto[a.product_id] || []).push(a.semana_inicio);\nconst filas = [];\nfor (const [pid, semanas] of Object.entries(porProducto)) {\n  semanas.sort();\n  const d = new Date(semanas[0] + 'T00:00:00Z'), fin = new Date(hoy + 'T00:00:00Z');\n  while (d <= fin) {\n    const s = d.toISOString().slice(0, 10), a = agg[pid + '|' + s];\n    filas.push({ product_id: Number(pid), semana_inicio: s, unidades_vendidas: a ? a.u : 0,\n                 precio_prom: a && a.u ? Math.round(a.imp / a.u * 100) / 100 : null,\n                 stock_cierre: s === hoy ? (stock[pid] || 0) : null });\n    d.setUTCDate(d.getUTCDate() + 7);\n  }\n}\nreturn [{ json: { filas, productos: Object.keys(porProducto).length } }];"
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "b3f632f0-2a02-4c88-b628-e08fcfbb6430",
+      "name": "WF-01 Odoo: cargar dataset",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/sipd.dataset.semanal/cargar",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ filas: $json.filas }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "4cbd1efe-c2a0-446c-b705-2b4432cdaafe",
+      "name": "WF-01 Bitácora",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1760,
+        100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/sipd.ejecucion/registrar",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ flujo: 'WF-01 Extracción y consolidación', estado: 'ok', inicio: $('Parámetros').first().json.inicio, fin: new Date().toISOString(), registros: $('WF-01 Agregación semanal').first().json.filas.length, mensaje: 'Creados: ' + $json.creados + ', actualizados: ' + $json.actualizados }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "56f957e7-5318-4dcb-8246-ee79d901b637",
+      "name": "WF-02 IA: /evaluate",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        0,
+        450
+      ],
+      "parameters": {
+        "url": "={{ $env.IA_URL }}/evaluate",
+        "options": {}
+      }
+    },
+    {
+      "id": "4d2dacda-f02d-453c-9dc2-95c0913a8126",
+      "name": "WF-02 Odoo: registrar modelo",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        450
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/sipd.modelo/registrar",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ info: $json }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "62fb2ed4-8bde-4e65-b32d-5f545e71ce88",
+      "name": "WF-02 Odoo: historial por producto",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        450
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/sipd.dataset.semanal/historial",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ semanas: 20, lead_time: Number($env.SIPD_LEAD_TIME || 6), horizonte: 4 }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "0def93d2-6fc9-489b-8b29-189449c24cc3",
+      "name": "Loop Over Items",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        660,
+        450
+      ],
+      "parameters": {
+        "batchSize": 20,
+        "options": {}
+      }
+    },
+    {
+      "id": "53530d01-399b-4fd5-a0bc-c8cc25c299d5",
+      "name": "WF-02 IA: /predict",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        550
+      ],
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.IA_URL }}/predict",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "6716e289-b999-4c71-8e79-f5dc84121f91",
+      "name": "WF-02 Reunir predicciones",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        350
+      ],
+      "parameters": {
+        "jsCode": "// WF-02: junta las respuestas válidas de /predict (las que fallaron quedan fuera)\nconst predicciones = $input.all().map(i => i.json).filter(j => Array.isArray(j.demanda_estimada));\nreturn [{ json: { predicciones, fallidas: $input.all().length - predicciones.length } }];"
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "ee8b2e06-0205-4837-86a5-e3e5c4b7b192",
+      "name": "WF-02 Odoo: registrar predicciones",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        350
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/sipd.prediccion/registrar",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ predicciones: $json.predicciones }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "328aa143-eb40-4fe3-8335-806c214be93a",
+      "name": "WF-03 ¿Hay alertas?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        350
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "44b743e7-f971-4ecb-af3b-b7a290f78f23",
+              "leftValue": "={{ ($json.alertas || []).length }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "1980c1bf-8766-441e-a6ef-fee7dc6d1798",
+      "name": "WF-03 Resumen de alertas",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        250
+      ],
+      "parameters": {
+        "jsCode": "// WF-03: arma el correo con las alertas generadas\nconst alertas = $json.alertas || [];\nconst nombre = { QUIEBRE_INMINENTE: 'Quiebre inminente', SOBRESTOCK: 'Sobrestock', BAJA_ROTACION: 'Baja rotación' };\nconst orden = { QUIEBRE_INMINENTE: 0, SOBRESTOCK: 1, BAJA_ROTACION: 2 };\nalertas.sort((a, b) => orden[a.tipo] - orden[b.tipo] || b.cantidad_sugerida - a.cantidad_sugerida);\nconst filas = alertas.map(a => `<tr><td>${nombre[a.tipo] || a.tipo}</td><td>${a.sku}</td><td>${a.producto}</td><td align=\"right\">${a.stock}</td><td align=\"right\">${a.demanda_horizonte}</td><td align=\"right\">${a.cantidad_sugerida}</td></tr>`).join('');\nconst html = `<p>El sistema SIPD generó <b>${alertas.length}</b> alertas de inventario.</p>\n<table border=\"1\" cellpadding=\"4\" cellspacing=\"0\" style=\"border-collapse:collapse;font-family:Arial;font-size:12px\">\n<tr style=\"background:#0b4884;color:#fff\"><th>Alerta</th><th>SKU</th><th>Producto</th><th>Stock</th><th>Demanda estimada (4 sem.)</th><th>Cantidad sugerida</th></tr>${filas}</table>\n<p>Revise el detalle en Odoo: SIPD &gt; Alertas y recomendaciones.</p>`;\nreturn [{ json: { html, total: alertas.length } }];"
+      }
+    },
+    {
+      "id": "a7aaa0e7-5dfb-4df5-8aaf-15538de9611a",
+      "name": "WF-03 Enviar alertas",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1760,
+        250
+      ],
+      "parameters": {
+        "fromEmail": "={{ $env.SIPD_EMAIL_ORIGEN }}",
+        "toEmail": "={{ $env.SIPD_EMAIL_DESTINO }}",
+        "subject": "=SIPD: {{ $json.total }} alertas de inventario",
+        "emailFormat": "html",
+        "html": "={{ $json.html }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "68b84242-8770-4a0c-9504-3c54b49aff5c",
+      "name": "WF-02/03 Bitácora",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1980,
+        350
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ODOO_URL }}/json/2/sipd.ejecucion/registrar",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=bearer {{ $env.ODOO_API_KEY }}"
+            },
+            {
+              "name": "X-Odoo-Database",
+              "value": "={{ $env.ODOO_DB }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ flujo: 'WF-02/WF-03 Predicción y alertas', estado: 'ok', inicio: $('Parámetros').first().json.inicio, fin: new Date().toISOString(), registros: $('WF-02 Odoo: registrar predicciones').first().json.predicciones, mensaje: 'Alertas: ' + $('WF-02 Odoo: registrar predicciones').first().json.alertas.length + ', fallidas en /predict: ' + $('WF-02 Reunir predicciones').first().json.fallidas }) }}",
+        "options": {}
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "58c9a1c9-0c5c-4cb6-8449-481a83f61a54",
+      "name": "Nota",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -220
+      ],
+      "parameters": {
+        "width": 620,
+        "height": 180,
+        "content": "## SIPD – Actualización semanal\nFila superior: **WF-01** extrae ventas y existencias de Odoo y actualiza `sipd.dataset.semanal`.\nFila inferior: **WF-02** pide la predicción de cada producto al servicio de IA y la guarda; **WF-03** envía el correo de alertas.\nLos errores los registra el flujo **WF-04** (configúralo en *Settings → Error workflow*)."
+      }
+    }
+  ],
+  "connections": {
+    "Cada lunes 02:00": {
+      "main": [
+        [
+          {
+            "node": "Parámetros",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ejecutar manualmente": {
+      "main": [
+        [
+          {
+            "node": "Parámetros",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parámetros": {
+      "main": [
+        [
+          {
+            "node": "WF-01 Odoo: pedidos confirmados",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-01 Odoo: pedidos confirmados": {
+      "main": [
+        [
+          {
+            "node": "WF-01 Odoo: líneas de venta",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-01 Odoo: líneas de venta": {
+      "main": [
+        [
+          {
+            "node": "WF-01 Odoo: productos",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-01 Odoo: productos": {
+      "main": [
+        [
+          {
+            "node": "WF-01 Odoo: existencias",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-01 Odoo: existencias": {
+      "main": [
+        [
+          {
+            "node": "WF-01 Agregación semanal",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-01 Agregación semanal": {
+      "main": [
+        [
+          {
+            "node": "WF-01 Odoo: cargar dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-01 Odoo: cargar dataset": {
+      "main": [
+        [
+          {
+            "node": "WF-01 Bitácora",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-01 Bitácora": {
+      "main": [
+        [
+          {
+            "node": "WF-02 IA: /evaluate",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-02 IA: /evaluate": {
+      "main": [
+        [
+          {
+            "node": "WF-02 Odoo: registrar modelo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-02 Odoo: registrar modelo": {
+      "main": [
+        [
+          {
+            "node": "WF-02 Odoo: historial por producto",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-02 Odoo: historial por producto": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-02 IA: /predict": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-02 Reunir predicciones": {
+      "main": [
+        [
+          {
+            "node": "WF-02 Odoo: registrar predicciones",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-02 Odoo: registrar predicciones": {
+      "main": [
+        [
+          {
+            "node": "WF-03 ¿Hay alertas?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-03 Resumen de alertas": {
+      "main": [
+        [
+          {
+            "node": "WF-03 Enviar alertas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-03 Enviar alertas": {
+      "main": [
+        [
+          {
+            "node": "WF-02/03 Bitácora",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items": {
+      "main": [
+        [
+          {
+            "node": "WF-02 Reunir predicciones",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "WF-02 IA: /predict",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WF-03 ¿Hay alertas?": {
+      "main": [
+        [
+          {
+            "node": "WF-03 Resumen de alertas",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "WF-02/03 Bitácora",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/La_Paz"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sipd_dataset_admin,sipd.dataset.semanal admin,model_sipd_dataset_semanal,group_sipd_admin,1,1,1,1
+access_sipd_modelo_admin,sipd.modelo admin,model_sipd_modelo,group_sipd_admin,1,1,1,1
+access_sipd_prediccion_admin,sipd.prediccion admin,model_sipd_prediccion,group_sipd_admin,1,1,1,1
+access_sipd_alerta_admin,sipd.alerta admin,model_sipd_alerta,group_sipd_admin,1,1,1,1
+access_sipd_ejecucion_admin,sipd.ejecucion admin,model_sipd_ejecucion,group_sipd_admin,1,1,1,1
