@@ -376,8 +376,7 @@
       ],
       "parameters": {
         "jsCode": "// WF-02: junta las respuestas válidas de /predict (las que fallaron quedan fuera)\nconst predicciones = $input.all().map(i => i.json).filter(j => Array.isArray(j.demanda_estimada));\nreturn [{ json: { predicciones, fallidas: $input.all().length - predicciones.length } }];"
-      },
-      "executeOnce": true
+      }
     },
     {
       "id": "ee8b2e06-0205-4837-86a5-e3e5c4b7b192",
