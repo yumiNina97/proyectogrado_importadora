@@ -22,8 +22,20 @@ administrador.
 
 1. Abre http://localhost:8069 (o la dirección del servidor de la empresa).
 2. Escribe tu correo y contraseña. Si aparece una lista de bases, elige **leanova_real**.
-3. Las funciones del sistema están en el menú **SIPD**. El personal de ventas y almacén solo ve
-   Ventas e Inventario.
+3. Las funciones del sistema están en el menú **SIPD**, que solo ve el administrador.
+
+### Usuarios y permisos por rol
+
+| Usuario | Qué hace | Qué no puede hacer |
+|---|---|---|
+| Administrador / responsable de compras | Todo: predicciones, alertas, configuración y decisión de compra | — |
+| Vendedora (Ventas: Usuario) | Registra y confirma sus ventas | Validar entregas, ajustar inventario, ver SIPD |
+| Encargado de almacén (Inventario: Usuario) | Valida entregas y ajusta existencias; consulta las ventas | Crear o modificar ventas, ver SIPD |
+| Integración n8n (usuario técnico) | Lee ventas y existencias y escribe en SIPD | Iniciar sesión |
+
+Las reglas que impiden validar entregas sin ser de almacén y modificar ventas desde almacén están en
+el módulo SIPD desde la versión 19.0.1.2.0. Las ventas se agrupan en dos equipos: **Ventas
+mayoristas** (notas NV-) y **Ventas en ferias y redes** (pedidos PED-).
 
 ## 3. Registrar las ventas (personal de ventas y almacén)
 
@@ -33,7 +45,9 @@ La calidad de las predicciones depende de que todas las ventas estén en Odoo.
 2. Elige el cliente (o crea uno; puede ser un código como *CLI-001*), la fecha y agrega cada
    producto con su cantidad y precio.
 3. Pulsa **Confirmar**. Solo los pedidos confirmados cuentan como venta.
-4. Registra también las ventas de feria y las del cuaderno; si una venta se anula, cancela el
+4. La salida del producto la valida el **encargado de almacén** en **Inventario → Entregas →
+   Validar**; la vendedora no puede validarla.
+5. Registra también las ventas de feria y las del cuaderno; si una venta se anula, cancela el
    pedido en lugar de borrarlo.
 
 Recomendaciones:

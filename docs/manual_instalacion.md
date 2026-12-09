@@ -171,6 +171,7 @@ Mientras no exista la credencial, los flujos siguen funcionando y solo omiten el
 | `leanova_real` | 177 productos y 750 ventas reales (notas mayoristas y cuaderno minorista) | Base de trabajo |
 | `leanova` | 141 productos de las notas y 297 notas (71 reales y 226 sintéticas) | Primer entrenamiento |
 | `leanova_prueba` | Datos simulados (`*PRUEBA*`) | Ensayos (`./sipd.sh preparar-odoo`) |
+| `leanova_demo` | Las mismas ventas reales y un stock demostrativo | Probar las alertas de sobrestock y baja rotación, y los permisos por rol |
 
 Odoo arranca con `--db-filter=^leanova`, por lo que solo muestra estas bases y nunca la de n8n.
 

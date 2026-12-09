@@ -19,3 +19,6 @@ datos/plantilla_ventas_reales.xlsx
 
 # Dataset exportado de Odoo para reentrenar (se regenera)
 ia-service/datos/dataset.csv
+
+# Claves de los usuarios de prueba por rol (no se publican)
+pruebas/*.local.txt
