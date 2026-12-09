@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nombre, logo y colores de LEANOVA Import para la empresa principal.
+     Los colores se usan en el encabezado de los documentos (pedidos, entregas). -->
+<odoo>
+    <record id="base.main_company" model="res.company">
+        <field name="name">LEANOVA Import</field>
+        <field name="logo" type="base64" file="leanova_tema/static/img/leanova_logo.png"/>
+        <field name="primary_color">#084D9A</field>
+        <field name="secondary_color">#D32536</field>
+    </record>
+</odoo>

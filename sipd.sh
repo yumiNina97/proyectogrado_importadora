@@ -20,6 +20,7 @@ Comandos:
   ./sipd.sh cargar-reales     Crea la base leanova_real con el catálogo unificado y SOLO ventas reales
   ./sipd.sh entrenar-reales [corte]  Entrena con las ventas reales (por defecto corte 2026-11-02)
   ./sipd.sh actualizar-modulo [base] Actualiza el módulo SIPD en una base que ya existe (por defecto leanova_real)
+  ./sipd.sh instalar-tema [base]   Instala el logo y los colores de LEANOVA Import en Odoo (por defecto leanova_real)
   ./sipd.sh pruebas-ia        Ejecuta las 23 pruebas unitarias dentro del contenedor de IA
   ./sipd.sh entrenar [csv] [corte]  Entrena y compara los modelos (por defecto los datos de PRUEBA) y reinicia la IA
   ./sipd.sh exportar-dataset  Exporta de Odoo el dataset semanal con categoría a ia-service/datos/dataset.csv
@@ -69,6 +70,9 @@ case "$1" in
   actualizar-modulo)
     docker compose run --rm odoo odoo -d "${2:-leanova_real}" -u sipd --stop-after-init \
       && docker compose restart odoo && echo "✓ Módulo SIPD actualizado en ${2:-leanova_real}" ;;
+  instalar-tema)
+    docker compose run --rm odoo odoo -d "${2:-leanova_real}" -i leanova_tema --stop-after-init \
+      && docker compose restart odoo && echo "✓ Logo y colores de LEANOVA instalados en ${2:-leanova_real}" ;;
   exportar-dataset)
     [ -d .venv ] || { python3 -m venv .venv && .venv/bin/pip install -q --upgrade pip openpyxl; }
     DB=$(grep '^ODOO_DB=' .env | cut -d= -f2)

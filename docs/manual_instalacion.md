@@ -160,6 +160,7 @@ Mientras no exista la credencial, los flujos siguen funcionando y solo omiten el
 |---|---|
 | Pasaron varias semanas con ventas nuevas en Odoo | Ejecutar el flujo (se actualiza el dataset) y luego `./sipd.sh entrenar <csv> <corte>` con el dataset exportado (`scripts/exportar_dataset.py`) |
 | Se actualizó el código del módulo SIPD | `./sipd.sh actualizar-modulo leanova_real` |
+| Aplicar el logo y los colores de LEANOVA Import (módulo `leanova_tema`) | `./sipd.sh instalar-tema leanova_real` (y `leanova_demo` si se usa) |
 | Se actualizó el código del servicio de IA | `./sipd.sh iniciar` (reconstruye la imagen) |
 | Llegan nuevas notas o páginas del cuaderno | Agregarlas a los archivos originales y ejecutar `./sipd.sh convertir-reales` y `./sipd.sh cargar-reales` (las ventas ya cargadas no se duplican) |
 | Bajar la última versión del repositorio | `git pull` y luego `./sipd.sh iniciar` |
